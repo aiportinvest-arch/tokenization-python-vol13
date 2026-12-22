@@ -1,0 +1,18 @@
+조작 50 | 거래 13 | 블록 17
+실패: 요청 r2 transfer | 블록 2 | NOT_VERIFIED | 호출 transfer
+실패: 요청 e2 escrow_claim | 블록 14 | BAD_SECRET | 호출 escrow_claim
+두 번 제출된 요청 ID: ['r1'] -> 거래는 13 건만 남는다
+블록 해시 재계산 일치 17/17 | 블록에 들어 있는 실패 거래 2건
+에스크로 상태: {'e': 'claimed'} | carol 의 tUSD: 30.0
+--- node test/test_vectors.js (종료 코드 0)
+PASS balances
+PASS supply
+PASS requests
+PASS txs
+PASS blocks
+PASS offramp
+PASS escrow
+PASS verify_chain
+PASS offramp process (영업시간 밖 대기 → 영업일 처리)
+PASS tamper detected
+ALL PASS (10 checks)

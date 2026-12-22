@@ -1,0 +1,12 @@
+세는 이름: A TokenLedger, B submitTx(, C produceBlock(, D verifyChain(
+file                 A   B   C   D
+ledger.js            2   0   1   1
+token.js             0  11   4   2
+protocol_view.js     0   2   0   0
+ledger_live.js       0   1   0   0
+
+세 시계가 같은 시간: 168 / 168
+은행이 열린 시간: 40 / 168 = 23.8%
+정시마다 현금화를 요청하면: 평균 15.6시간, 최장 64시간
+가장 오래 기다리는 요청 시각: 금 17:00
+장부의 최종 확정: 36 초(블록 세 개), 어느 때나 같다

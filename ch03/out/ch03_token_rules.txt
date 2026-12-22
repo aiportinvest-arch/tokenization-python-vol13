@@ -1,0 +1,19 @@
+[블록 1] 같은 사람에게 두 토큰을 보낸다
+  tUSD 10 -> carol: included
+  tSEC 10 -> carol: failed NOT_VERIFIED
+  tSEC 10 -> bob: included
+  잔액 tUSD {'alice': 90.0, 'bob': 0.0, 'carol': 10.0}
+  잔액 tSEC {'alice': 40.0, 'bob': 10.0, 'carol': 0.0}
+목록에 없는 발급자가 증명을 붙이면: UNTRUSTED_ISSUER
+
+발급자1 을 뺀 뒤 자격: 아무도 없음 | 남은 증명 기록 2 건
+[블록 2] 발급자를 뺀 뒤
+  tSEC 5 -> alice: failed SENDER_NOT_VERIFIED
+  tUSD 5 -> alice: included
+  잔액 tUSD {'alice': 95.0, 'bob': 0.0, 'carol': 5.0}
+  잔액 tSEC {'alice': 40.0, 'bob': 10.0, 'carol': 0.0}
+
+검사 순서(여럿이 잘못됐을 때 먼저 걸리는 것)
+  금액 0, 자격 없음 -> BAD_AMOUNT
+  잔액 부족, 자격 없음 -> INSUFFICIENT
+  보내는 쪽 자격 없음 -> SENDER_NOT_VERIFIED

@@ -1,0 +1,31 @@
+[정상] 수수료 0.4 tUSD
+  블록 0  + 0초  submitted
+  블록 1  +12초  included
+  블록 2  +24초  included
+  블록 3  +36초  finalized
+  재시도: 중복 True, 거래 1건, 나 899.6, 받는 사람 100
+[지연] 수수료 1.6 tUSD
+  블록 0  + 0초  submitted
+  블록 1  +12초  submitted
+  블록 2  +24초  submitted
+  블록 3  +36초  included
+  블록 4  +48초  included
+  블록 5  +60초  finalized
+  재시도: 중복 True, 거래 1건, 나 898.4, 받는 사람 100
+[서명 불일치]
+  status: rejected
+  err: BAD_SIGNATURE
+  pending: 0
+  sig: [0, 1]
+  seen: False
+  me: 1000
+[거절 뒤 재시도]
+  dup: False
+  status: included
+  amt: 0
+  me: 999.6
+  bob: 0
+[toyledger.py] submitted -> included -> included -> finalized
+  화면 원장과 같은 순서: True
+  재시도가 돌려준 ID 가 같다: True
+  나 900.0 / 받는 사람 100.0 (수수료 없음)

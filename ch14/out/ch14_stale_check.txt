@@ -1,0 +1,12 @@
+pipeline/build_products.py prev {'쓰기': [13], '읽기': []} | 'stale' 글자 1 번
+pipeline/build_data.py prev {'쓰기': [14], '읽기': [19, 19]} | 'stale' 글자 2 번
+
+호출 실패 때
+  지금 코드: {}
+  약속대로: {'price': {'v': 1.0, 'as_of': '이전 날', 'stale': True}}
+호출은 됐는데 응답에 없을 때
+  약속대로: {}
+
+다시 불러오기 기준일이 브라우저 날짜: True
+응답의 갱신 시각(last_updated_at)을 읽음: False
+막대가 새로 받은 값(PROD.live)을 읽음: False

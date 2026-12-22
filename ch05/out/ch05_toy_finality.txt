@@ -1,0 +1,14 @@
+[공개 체인: 확정 기준 2블록]
+  블록 0 뒤 | 모의  0초 | submitted
+  블록 1 뒤 | 모의 12초 | included
+  블록 2 뒤 | 모의 24초 | included
+  블록 3 뒤 | 모의 36초 | finalized
+  블록 4 뒤 | 모의 48초 | finalized
+  ledger.js 와 같은가: True
+[허가형 체인: 확정 기준 1블록]
+  블록 0 뒤 | 모의  0초 | submitted
+  블록 1 뒤 | 모의 12초 | included
+  블록 2 뒤 | 모의 24초 | finalized
+  블록 3 뒤 | 모의 36초 | finalized
+  블록 4 뒤 | 모의 48초 | finalized
+  ledger.js 와 같은가: True

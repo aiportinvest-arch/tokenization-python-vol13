@@ -1,0 +1,16 @@
+허용 목록 밖으로 tSEC 10      파이썬 NOT_VERIFIED  ledger.js NOT_VERIFIED  같다
+잔액보다 큰 송금 500          파이썬 INSUFFICIENT  ledger.js INSUFFICIENT  같다
+0 tUSD 송금              파이썬 BAD_AMOUNT    ledger.js BAD_AMOUNT    같다
+에스크로 1: 틀린 비밀          파이썬 BAD_SECRET    ledger.js BAD_SECRET    같다
+에스크로 1: 맞는 비밀          파이썬 성공            ledger.js 성공            같다
+에스크로 1: 한 번 더 청구       파이썬 BAD_STATE     ledger.js BAD_STATE     같다
+에스크로 2: 만료 전 환불        파이썬 CANNOT_REFUND ledger.js CANNOT_REFUND 같다
+에스크로 2: 만료 뒤 청구        파이썬 EXPIRED       ledger.js EXPIRED       같다
+에스크로 2: 만료 뒤 환불        파이썬 성공            ledger.js 성공            같다
+끝난 뒤 tUSD: me 70.00 | carol 30.00 | ESCROW 0.00 | 두 구현 같다: True
+가디언 복구 (파이썬 토이 원장에만 있다)
+  승인 전 실행        NOT_ENOUGH_APPROVALS
+  명단 밖 사람의 승인  NOT_GUARDIAN
+  g1 이 두 번 승인     NOT_ENOUGH_APPROVALS
+  g2 승인 직후        TIME_LOCK
+  24시간 뒤           성공

@@ -1,0 +1,26 @@
+조작 50 개, 그 가운데 거래 제출 14 번, 블록 17 번
+출발 시각 399600 초, 확정 블록 수 2
+다시 만든 지문이 같은 블록: 17 / 17
+  #1 6ad4d04a06fe94bb  거래 1건
+  #2 786cf9b96a13d0c7  거래 1건
+  #17 d7e8c93c72b2bb05  거래 0건
+빈 블록: [3, 4, 5, 17]
+거래 13 건, 상태: {'finalized': 10, 'failed': 2, 'included': 1}
+  실패 045f33d6  블록 #2  NOT_VERIFIED
+  실패 def6217c  블록 #14  BAD_SECRET
+
+손대지 않은 사슬: 0
+블록마다 두 가지로 변조: 34 / 34 번 그 번호를 짚음
+
+[node test_vectors.js] 종료 코드 0
+PASS balances
+PASS supply
+PASS requests
+PASS txs
+PASS blocks
+PASS offramp
+PASS escrow
+PASS verify_chain
+PASS offramp process (영업시간 밖 대기 → 영업일 처리)
+PASS tamper detected
+ALL PASS (10 checks)
