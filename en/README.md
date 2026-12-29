@@ -1,4 +1,4 @@
-# Tokenization: Prove It Through Investing and Transfers — code of the Python Code Edition, Volume 13
+# Tokenization: Prove It Through Investing and Transfers — code of the Python Code Edition, Volume 12
 
 Author: Jason Lee. Experiment scripts and their output, one folder per chapter.
 

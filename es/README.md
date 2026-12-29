@@ -1,4 +1,4 @@
-# Tokenización: demuéstrelo con la inversión y las transferencias — código de la edición de código en Python, tomo 13
+# Tokenización: demuéstrelo con la inversión y las transferencias — código de la edición de código en Python, tomo 12
 
 Autor: Jason Lee. Scripts de los experimentos y sus resultados, una carpeta por capítulo.
 
