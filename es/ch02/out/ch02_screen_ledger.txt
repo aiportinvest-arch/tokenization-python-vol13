@@ -1,0 +1,11 @@
+bloque #1  tx 1  hash e254028a
+bloque #2  tx 1  hash 281ecd94
+bloque #3  tx 1  hash 6ad5b20a
+cadena sin tocar -> 0
+forged en la lista de #2 -> 2 (igual que el botón de alteración)
+restaurada -> 0
+monto de la transacción de #2, 5 -> 500 -> 0
+estado de la transacción de #2 puesto en fallida -> 0
+sumar 900 al saldo de bob -> 0
+Dinero recibido por carol: casilla del nombre 5 tUSD, casilla de la dirección 7 tUSD
+Total de todas las casillas: 3000 tUSD

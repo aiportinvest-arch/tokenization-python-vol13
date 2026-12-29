@@ -1,0 +1,27 @@
+A: 7% of net assets requested every quarter
+   Q    in line    paid   queued  assets  queue/assets
+   1      70.0    50.0     20.0    950.0     2.1%
+   2      86.5    47.5     39.0    902.5     4.3%
+   3     102.2    45.1     57.1    857.4     6.7%
+   4     117.1    42.9     74.2    814.5     9.1%
+   5     131.2    40.7     90.5    773.8    11.7%
+   6     144.7    38.7    106.0    735.1    14.4%
+   7     157.4    36.8    120.7    698.3    17.3%
+   8     169.5    34.9    134.6    663.4    20.3%
+ Queue at Q8: screen formula 16.0% / this 20.3%
+
+B: new requests fall to 2% after 4 quarters
+   Q    in line    paid   queued  assets  queue/assets
+   1      70.0    50.0     20.0    950.0     2.1%
+   2      86.5    47.5     39.0    902.5     4.3%
+   4     117.1    42.9     74.2    814.5     9.1%
+   6      65.2    38.7     26.5    735.1     3.6%
+   8      18.5    18.5      0.0    679.9     0.0%
+  10      13.3    13.3      0.0    653.0     0.0%
+  12      12.8    12.8      0.0    627.1     0.0%
+ Quarter in which the queue cleared: 8
+
+C: holders want 70 but ask for more
+  asked    70 → paid   50, payout ratio  71%
+  asked   105 → paid   50, payout ratio  48%
+  asked   140 → paid   50, payout ratio  36%

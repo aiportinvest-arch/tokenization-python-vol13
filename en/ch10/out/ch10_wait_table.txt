@@ -1,0 +1,25 @@
+request    processed  wait
+Fri 15:00  Fri 15:00    0 h
+Fri 16:00  Fri 16:00    0 h
+Fri 17:00  Mon 09:00   64 h
+Fri 21:00  Mon 09:00   60 h
+Sat 10:00  Mon 09:00   47 h
+Sun 23:00  Mon 09:00   10 h
+Mon 08:00  Mon 09:00    1 h
+Tue 18:00  Wed 09:00   15 h
+
+of the 168 hours of a week, 40 are processed at once (23.8%)
+average wait 15.6 h, longest wait 64 h (request on Fri 17:00)
+
+Average wait by weekday (the 24 hours of that day)
+  Mon    5.7 h  ######
+  Tue    5.7 h  ######
+  Wed    5.7 h  ######
+  Thu    5.7 h  ######
+  Fri   19.7 h  ####################
+  Sat   45.5 h  ##############################################
+  Sun   21.5 h  ######################
+
+Just before and after closing (1-second steps)
+  Fri 16:59:59 -> wait 0.00 h
+  Fri 17:00:00 -> wait 64.00 h

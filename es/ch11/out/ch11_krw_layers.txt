@@ -1,0 +1,17 @@
+USDT 0.99871 USD, tipo 1,339.44, precio local 1,364 KRW
+  diferencia en pantalla +1.834%
+  desviación en dólares  -0.129%
+  prima local            +1.965%
+  multiplicando de vuelta +1.834%
+
+Si el tipo se hubiera movido tras la publicación (precio local fijo)
+  tipo -1.0% (1,326.05) -> diferencia +2.86%
+  tipo -0.5% (1,332.74) -> diferencia +2.35%
+  tipo +0.0% (1,339.44) -> diferencia +1.83%
+  tipo +0.5% (1,346.14) -> diferencia +1.33%
+  tipo +1.0% (1,352.83) -> diferencia +0.83%
+  tipo +1.5% (1,359.53) -> diferencia +0.33%
+  tipo con diferencia 0: 1,364.00 KRW, +1.83% respecto del publicado
+
+Si la desviación en dólares es de -5% y la prima local se mantiene
+  precio local teórico 1,297 KRW, -3.13% frente al tipo

@@ -1,0 +1,20 @@
+1) Made-up product that earns exactly the benchmark rate
+  360-day simple (SOFR)   3.920%   gap by screen formula +0.000%p
+  365-day simple (APR)    3.974%   gap by screen formula +0.054%p
+  7-day annualized        3.976%   gap by screen formula +0.056%p
+  365-day comp. (APY)     4.054%   gap by screen formula +0.134%p
+
+2) Made-up product after a 0.15% annual fee
+  360-day simple (SOFR)   3.772%   gap by screen formula -0.148%p
+  365-day simple (APR)    3.824%   gap by screen formula -0.096%p
+  7-day annualized        3.826%   gap by screen formula -0.094%p
+  365-day comp. (APY)     3.898%   gap by screen formula -0.022%p
+
+3) 360-day simple equivalent of an input of 4.30% under each definition
+  if 4.30% is 360-day simple: 4.300%, gap vs SOFR +0.380%p
+  if 4.30% is 365-day simple: 4.241%, gap vs SOFR +0.321%p
+  if 4.30% is 365-day compound: 4.153%, gap vs SOFR +0.233%p
+
+4) Interest on 10,000 dollars held for one year (365 days)
+  At the benchmark rate  simple  397.44 USD  reinvested daily  405.43 USD
+  After the fee          simple  382.44 USD  reinvested daily  389.83 USD

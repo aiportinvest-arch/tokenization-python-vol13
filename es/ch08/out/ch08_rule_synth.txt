@@ -1,0 +1,15 @@
+Total solicitado 150 | límite 60
+[A prorrata] termina en 3 ciclos
+  ciclo 1: A   4.00 B  16.00 C  10.00 D  24.00 E   6.00 | suma 60.000000
+  ciclo 2: A   4.00 B  16.00 C  10.00 D  24.00 E   6.00 | suma 60.000000
+  ciclo 3: A   2.00 B   8.00 C   5.00 D  12.00 E   3.00 | suma 30.000000
+  ciclos promedio hasta que una participación se vuelve dinero: A 1.80 B 1.80 C 1.80 D 1.80 E 1.80
+[Orden de llegada] termina en 3 ciclos
+  ciclo 1: A  10.00 B  40.00 C  10.00 D   0.00 E   0.00 | suma 60.000000
+  ciclo 2: A   0.00 B   0.00 C  15.00 D  45.00 E   0.00 | suma 60.000000
+  ciclo 3: A   0.00 B   0.00 C   0.00 D  15.00 E  15.00 | suma 30.000000
+  ciclos promedio hasta que una participación se vuelve dinero: A 1.00 B 1.00 C 1.60 D 2.25 E 3.00
+[Si se divide la solicitud] 'D' presenta 60 como tres solicitudes de 20
+  pago del primer ciclo: una solicitud 24000000 | suma de tres 24000000 (unidades mínimas)
+[Si se infla la solicitud] 'D' escribe 120 en vez de 60 (suponiendo que no se comprueban las tenencias)
+  pago del primer ciclo 34.29 part. (con honradez, 24.00)

@@ -1,0 +1,12 @@
++ = next week · deposit: the time of the request
+request → stablecoin / MMF(ledger) / MMF(analysis screen)
+Wed 08:00 → Wed 09:00:00 / Wed 09:01:12 / Thu 09:00:00
+Fri 10:00 → Fri 10:00:36 / +Mon 09:01:12 / +Tue 09:00:00
+Fri 15:00 → Fri 15:00:36 / +Mon 09:01:12 / +Tue 09:00:00
+Fri 16:59:50 → +Mon 09:00:00 / +Mon 09:01:12 / +Tue 09:00:00
+Fri 21:00 → +Mon 09:00:00 / +Mon 09:01:12 / +Tue 09:00:00
+Sat 12:00 → +Mon 09:00:00 / +Mon 09:01:12 / +Tue 09:00:00
+
+Hours waited from Fri 15:00: deposit 0.00 / stablecoin 0.01 / MMF ledger 66.02 / MMF analysis screen 90.00
+Of 168 whole hours, stablecoin and MMF(ledger) arrive in the same hour: 128
+Average wait over the week's hours (h): stablecoin 15.6 · MMF ledger 22.8 · MMF analysis screen 53.6

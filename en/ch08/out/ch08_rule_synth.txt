@@ -1,0 +1,15 @@
+Total requested 150 | limit 60
+[Pro rata] done in 3 cycles
+  cycle 1: A   4.00 B  16.00 C  10.00 D  24.00 E   6.00 | total 60.000000
+  cycle 2: A   4.00 B  16.00 C  10.00 D  24.00 E   6.00 | total 60.000000
+  cycle 3: A   2.00 B   8.00 C   5.00 D  12.00 E   3.00 | total 30.000000
+  average cycles until one share turns into money: A 1.80 B 1.80 C 1.80 D 1.80 E 1.80
+[First come] done in 3 cycles
+  cycle 1: A  10.00 B  40.00 C  10.00 D   0.00 E   0.00 | total 60.000000
+  cycle 2: A   0.00 B   0.00 C  15.00 D  45.00 E   0.00 | total 60.000000
+  cycle 3: A   0.00 B   0.00 C   0.00 D  15.00 E  15.00 | total 30.000000
+  average cycles until one share turns into money: A 1.00 B 1.00 C 1.60 D 2.25 E 3.00
+[If a request is split] 'D' files 60 as three requests of 20
+  first-cycle payment: one request 24000000 | three requests 24000000 (base units)
+[If a request is inflated] 'D' writes 120 instead of 60 (assuming holdings are not checked)
+  first-cycle payment 34.29 shares (honest: 24.00)

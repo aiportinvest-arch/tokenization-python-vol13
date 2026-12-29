@@ -1,0 +1,11 @@
+[todo bien] datos 2 · salida recolección 0 · salida paquete 0
+[fuente manual vacía] datos 2 · salida recolección 1 · salida paquete 0
+   - manual inmuebles: sin as_of/source
+[falta fecha manual] datos 1 · salida recolección 1 · salida paquete 0
+   - manual tesoro: sin as_of/source
+[falla auto, hay valor anterior] datos 2 · salida recolección 0 · salida paquete 0 · queda valor anterior ['oferta']
+   - oferta: timed out
+[falla auto, sin valor anterior] datos 1 · salida recolección 0 · salida paquete 0
+   - oferta: timed out
+[valor manual erróneo (140.0)] datos 2 · salida recolección 0 · salida paquete 0
+[JSON editado a mano] datos detectados al empaquetar: ['oferta'] 1

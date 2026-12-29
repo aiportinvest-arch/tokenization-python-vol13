@@ -1,0 +1,16 @@
+tSEC 10 to outside allowlist   Python NOT_VERIFIED  ledger.js NOT_VERIFIED  same
+send 500, over balance         Python INSUFFICIENT  ledger.js INSUFFICIENT  same
+send 0 tUSD                    Python BAD_AMOUNT    ledger.js BAD_AMOUNT    same
+escrow 1: wrong secret         Python BAD_SECRET    ledger.js BAD_SECRET    same
+escrow 1: right secret         Python OK            ledger.js OK            same
+escrow 1: claim again          Python BAD_STATE     ledger.js BAD_STATE     same
+escrow 2: refund too early     Python CANNOT_REFUND ledger.js CANNOT_REFUND same
+escrow 2: claim after expiry   Python EXPIRED       ledger.js EXPIRED       same
+escrow 2: refund after expiry  Python OK            ledger.js OK            same
+tUSD at the end: me 70.00 | carol 30.00 | ESCROW 0.00 | both implementations same: True
+Guardian recovery (only in the Python toy ledger)
+  execute before approval     NOT_ENOUGH_APPROVALS
+  approval from outsider      NOT_GUARDIAN
+  g1 approved twice           NOT_ENOUGH_APPROVALS
+  right after g2 approves     TIME_LOCK
+  24 hours later              OK

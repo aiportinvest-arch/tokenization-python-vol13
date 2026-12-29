@@ -1,0 +1,26 @@
+recolectado: 2026-11-23T21:43Z errores: []
+tipos 18, productos 62, cifras 51
+por celda: {'price': 20, 'mcap': 18, 'tvl': 6, 'apy': 7}
+productos sin ninguna cifra: 39
+estado del contraste: {'Verificado': 10, 'Corrección aplicada': 41, 'Parcialmente sin confirmar': 11}
+
+tipo   prod prec. cap. TVL  APY
+tsy      5    3    3    0    0
+dep      2    0    0    0    0
+stb      5    5    5    0    1
+yield    3    3    3    0    2
+eq       4    0    0    0    0
+bond     4    0    0    0    0
+wal      3    0    0    0    0
+
+cifras sin fuente o fecha de referencia: 0
+fechas de referencia: ['2026-10-22', '2026-11-22', '2026-11-23']
+
+Productos de bonos del Tesoro y MMF
+   BUIDL $1,554.0M Verificado
+   BENJI Sin valor en vivo Corrección aplicada
+   OUSG Sin valor en vivo Verificado
+   USDY $2,365.5M Corrección aplicada
+   USTB $682.5M Corrección aplicada
+suma de capitalizaciones $4.60B / tamaño del tipo $14.09B
+productos en Tesoro/MMF y también en rendimiento: {'USDY'}

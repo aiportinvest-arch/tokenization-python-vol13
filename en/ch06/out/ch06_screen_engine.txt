@@ -1,0 +1,10 @@
+scene | status | reason | block | fee written | fee actually taken
+- tUSD 100 -> outside-allowlist address | included | - | 1 | 0.40 | 0.40
+- tSEC 10 -> outside-allowlist address | failed | NOT_VERIFIED | 2 | 0.40 | 0.00
+- tUSD 5000 (over balance) | failed | INSUFFICIENT | 3 | 0.40 | 0.00
+- content altered after signing | rejected | BAD_SIGNATURE | - | 0.00 | 0.00
+- tUSD 50, request ID same | included | - | 4 | 0.40 | 0.40
+- same request ID resubmitted | duplicate | - | 4 | 0.40 | 0.00
+- send while key is lost | cannot sign | KEY_LOST | - | 0.00 | 0.00
+my tUSD 849.2 | tUSD at outside-allowlist address 100.0 | fee account 0.8
+signature checks 4/5 | blocks 6 | hash chain check (0 = fine) 0

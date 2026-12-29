@@ -1,0 +1,14 @@
+1) Stablecoin: solicitud en ventanilla → 36 s → procesada
+   órdenes procesadas [1] · abono vie 15:00:36
+2) MMF tokenizado: solicitud → liquidar → cobrar → ventanilla
+   cobrar justo tras pedir: BAD_STATE
+   lun 09:00, liquidar con NAV del viernes (66 h): PAUSED_STALE_NAV
+   liquidar con NAV nuevo 1.0004 → 100.04 tUSD · abono lun 09:01:12
+3) Tesorería solo con los 100 suscritos y el NAV subió
+   antes de cobrar: emitido 100 · bloqueadas 100 · solicitud claimable
+   cobrar: INSUFFICIENT → emitido 0 · bloqueadas 0 · solicitud claimable
+4) Enviar participaciones directo a la ventanilla
+   ventanilla fuera de la lista permitida: NOT_VERIFIED
+   tras registrarla: [1] bank_paid · procesada sin liquidar
+5) Comparar nextBiz9 con el JavaScript original
+   horas en punto que coinciden: 168 / 168 · vie 15:00 → lun 09:00:00

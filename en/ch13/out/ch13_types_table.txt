@@ -1,0 +1,22 @@
+all: 18 rows, match with the original
+   first 3: Stablecoin / Spot crypto ETFs / Liquid staking token
+group=Crypto assets: 4 rows, match with the original
+   first 3: Spot crypto ETFs / Liquid staking token / Yield-bearing stablecoin
+basis=Unconfirmed: 2 rows, match with the original
+   first 3: Infrastructure / Intellectual property · royalties
+basis=Verified: 9 rows, match with the original
+   first 3: Stablecoin / Tokenized Treasuries and money market funds / Private loans · private credit
+access=Limited: 5 rows, match with the original
+   first 3: Private loans · private credit / Commodities (gold, etc.) / Tokenized stocks·ETFs
+access=Partially possible: 1 rows, match with the original
+   first 3: Tokenized Treasuries and money market funds
+size ascending: 18 rows, match with the original
+   first 3: Deposit token / Infrastructure / Art · collectibles
+standardization descending: 18 rows, match with the original
+   first 3: Tokenized Treasuries and money market funds / Deposit token / Stablecoin
+by group: {'Security type': 3, 'Cash-like': 2, 'Physical-backed': 5, 'Private type': 4, 'Crypto assets': 4}
+by access: {'some': 1, 'limited': 5, 'unk': 12}
+by basis: {'Verified': 9, 'Not cross-checked': 7, 'Unconfirmed': 2}
+no size: 6
+4 crypto rows: ['Spot crypto ETFs', 'Liquid staking token', 'Yield-bearing stablecoin', 'Tokenized stocks in wallets']
+access values that mean 'Possible': none

@@ -1,0 +1,22 @@
+todos: 18 filas, coincide con el original
+   primeras 3: Stablecoin / ETF spot de criptoactivos / Token de staking líquido
+grupo=Criptoactivos: 4 filas, coincide con el original
+   primeras 3: ETF spot de criptoactivos / Token de staking líquido / Stablecoin con rendimiento
+base=Sin confirmar: 2 filas, coincide con el original
+   primeras 3: Infraestructura / Propiedad intelectual · regalías
+base=Verificado: 9 filas, coincide con el original
+   primeras 3: Stablecoin / Bonos del Tesoro y fondos del mercado monetario tokenizados / Préstamos privados · crédito privado
+acceso=Limitado: 5 filas, coincide con el original
+   primeras 3: Préstamos privados · crédito privado / Materias primas (oro, etc.) / Acciones y ETF tokenizados
+acceso=Parcialmente posible: 1 filas, coincide con el original
+   primeras 3: Bonos del Tesoro y fondos del mercado monetario tokenizados
+tamaño ascendente: 18 filas, coincide con el original
+   primeras 3: Token de depósito / Infraestructura / Arte · coleccionables
+estandarización descendente: 18 filas, coincide con el original
+   primeras 3: Bonos del Tesoro y fondos del mercado monetario tokenizados / Token de depósito / Stablecoin
+por grupo: {'Tipo valor': 3, 'Similar a efectivo': 2, 'Respaldado por activo físico': 5, 'Tipo privado': 4, 'Criptoactivos': 4}
+por acceso: {'some': 1, 'limited': 5, 'unk': 12}
+por base: {'Verificado': 9, 'Sin contrastar': 7, 'Sin confirmar': 2}
+sin tamaño: 6
+4 filas cripto: ['ETF spot de criptoactivos', 'Token de staking líquido', 'Stablecoin con rendimiento', 'Acciones tokenizadas en billeteras']
+valores de acceso que significan 'Posible': ninguno

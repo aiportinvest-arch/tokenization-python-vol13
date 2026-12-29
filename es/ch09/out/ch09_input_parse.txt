@@ -1,0 +1,21 @@
+Expresiones recortadas: parseFloat(fundYield[k]) / isNaN(y)?null:y-sofr
+
+Texto escrito  Diferencia en pantalla
+  '4.3'       +0.38%p
+  ' 4.3 '     +0.38%p
+  '4.3%'      +0.38%p
+  '4,3'       +0.08%p
+  'aprox. 4.3' Sin confirmar
+  ''          Sin confirmar
+  '-1'        -4.92%p
+  '430'       +426.08%p
+
+Con lectura estricta
+  '4.3'        +0.38%p
+  ' 4.3 '      +0.38%p
+  '4.3%'       +0.38%p
+  '4,3'        Sin confirmar
+  'aprox. 4.3' Sin confirmar
+  ''           Sin confirmar
+  '-1'         Sin confirmar
+  '430'        Sin confirmar

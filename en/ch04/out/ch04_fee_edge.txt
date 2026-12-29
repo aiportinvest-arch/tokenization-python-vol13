@@ -1,0 +1,14 @@
+[current code] starting balance 1,000, fee 0.4 tUSD
+  send 999.6 -> included 
+      me 0, recipient 999.6, fee entry 0.4, total 3,000
+  send 999.7 -> included 
+      me -0.1, recipient 999.7, fee entry 0.4, total 3,000
+  send 1000 -> included 
+      me -0.4, recipient 1000, fee entry 0.4, total 3,000
+[amount added to the check] starting balance 1,000, fee 0.4 tUSD
+  send 999.6 -> included 
+      me 0, recipient 999.6, fee entry 0.4, total 3,000
+  send 999.7 -> failed FEE_INSUFFICIENT
+      me 1000, recipient 0, fee entry 0, total 3,000
+  send 1000 -> failed FEE_INSUFFICIENT
+      me 1000, recipient 0, fee entry 0, total 3,000

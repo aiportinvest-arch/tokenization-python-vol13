@@ -1,0 +1,14 @@
+First Monday settle try: PAUSED_STALE_NAV (NAV age 66 h)
+Send 100 tUSD | finality | 36 s | finalized
+Subscribe 100 tUSD | finality | 36 s | finalized
+Redeem 50 shares | finality | 36 s | finalized
+Redemption settlement | next business day 09:00 | 237,492 s | claimable
+Redemption claim | finality | 36 s | finalized
+Cash out 40 tUSD | finality | 36 s | finalized
+Bank deposit | bank hours | 0 s | bank_paid
+Shares subscribed 100.341159 | Cash from redemption 49.83 tUSD
+Finished at Mon 09:01:12
+Inside the ledger 180 s, outside the ledger 237492 s
+Cash out requested Fri 15:00 -> deposited Fri 15:00:00, 0 h later
+Cash out requested Fri 21:00 -> deposited Mon 09:00:00, 60 h later
+Cash out requested Sat 10:00 -> deposited Mon 09:00:00, 47 h later

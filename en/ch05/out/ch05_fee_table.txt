@@ -1,0 +1,25 @@
+1) Fee = gas x price (gwei) x 1e-9 (ETH)
+    21,000  Ethereum L1 1.83e-6 | Base (L2) 1.05e-7 | Arbitrum One 4.20e-7
+    65,000  Ethereum L1 5.66e-6 | Base (L2) 3.25e-7 | Arbitrum One 1.30e-6
+   150,000  Ethereum L1 1.31e-5 | Base (L2) 7.50e-7 | Arbitrum One 3.00e-6
+   cells that differ from Python: 0
+2) Finality time by stage (seconds); Ethereum is 2 confirmation blocks
+   Ethereum L1   [24, 24, 24]
+   Base (L2)     [0.2, 120, 1200]
+   Arbitrum One  [0.3, 'unconfirmed', 'unconfirmed']
+   Solana        [0.4, 'unconfirmed', 13]
+   Stellar       [5, 10, 15]
+3) Time of the last stage on two scales (bar of 40 cells)
+   Ethereum L1      24  linear #
+                        log    =======================
+   Base (L2)      1200  linear ########################################
+                        log    ========================================
+   Solana           13  linear #
+                        log    =====================
+   Stellar          15  linear #
+                        log    =====================
+4) Are the same constants in both files
+   Ethereum L1  bar 0.087 | card 0.087 | same
+   Base (L2)    bar 0.005 | card 0.005 | same
+   Arbitrum One bar 0.02 | card 0.02 | same
+   Ethereum / Base gas price = 17.4 times

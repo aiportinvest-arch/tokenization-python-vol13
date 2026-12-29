@@ -1,0 +1,12 @@
+1) a wallet with 10 shares requests redemption of -100 shares (price 1)
+   request: OK(1) | my shares 110.0 | supply 10.0
+   redeem and claim the shares that appeared: OK(100000000) | my tUSD 1090.0 | supply -90.0
+   with one check line added: BAD_AMOUNT
+2) 0-share redemption request: OK(1)
+   claim after settlement: BAD_AMOUNT | the request stays claimable
+3) claim by someone whose eligibility was revoked after the request: OK(49827550) | new subscription: NOT_VERIFIED
+4) subscribe 100 tUSD and redeem everything at the same price
+   price 0.996551 | shares 100346093 | money short on return 1 smallest units
+   price 1.000000 | shares 100000000 | money short on return 0 smallest units
+   price 1.040000 | shares 96153846 | money short on return 1 smallest units
+   price 3.000000 | shares 33333333 | money short on return 1 smallest units

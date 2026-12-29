@@ -1,0 +1,8 @@
+1) La bóveda solo tiene 30 tUSD y se reclaman 50 participaciones (precio 1)
+   reclamo -> INSUFFICIENT | emisión 0.0 | part. bloqueadas 0.0 | dinero recibido 0.0
+   reclamo -> INSUFFICIENT | emisión -50.0 | part. bloqueadas -50.0 | dinero recibido 0.0
+   reclamo tras llenar la bóveda -> éxito | dinero recibido 50.0 | emisión -100.0
+   ¿ledger.js cambia igual la emisión y las part. bloqueadas?: True
+   con la comprobación al principio -> TREASURY_SHORT | emisión 50.0 | part. bloqueadas 50.0
+2) Una solicitud de 1 unidad mínima junto a otra grande de 1000 participaciones, límite 60
+   parte de la solicitud pequeña 0 | estado partial | reclamo -> BAD_AMOUNT | estado tras reclamar partial

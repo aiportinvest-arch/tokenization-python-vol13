@@ -1,0 +1,26 @@
+Validators drawn
+    public 5 | permissioned 4
+Later blocks needed for finality
+    public 2 | permissioned 1
+Blocks from submission to finality
+    public 3 | permissioned 2
+Fee (low/normal/high/delay)
+    public [0.1, 0.4, 1.6, 1.6] | permissioned [0, 0, 0, 0]
+tUSD 10 -> address off the list
+    public included | permissioned included
+Fee of that transaction
+    public 0.4 | permissioned 0
+tSEC 10 -> address off the list
+    public failed NOT_VERIFIED | permissioned failed NOT_VERIFIED
+Did the failed transaction change a balance
+    public False | permissioned False
+
+Function table: 13 entries, transfer gas 51000 units
+Fee display: 0.4 = base 0.32 + priority 0.08
+Value of one gas unit: 7.843 millionths of 1 tUSD
+
+Check order of the screen ledger
+  amount 0 -> BAD_AMOUNT
+  short balance + not eligible -> INSUFFICIENT
+  frozen + not eligible -> FROZEN
+  paused + frozen + not eligible -> PAUSED

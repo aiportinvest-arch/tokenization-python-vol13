@@ -1,0 +1,18 @@
+61 slider steps
+  by status word: {'Large deviation': 36, 'Deviation': 20, 'Normal range': 5}
+  steps with exactly one band: 58, of which the word differs: 0
+  Steps that fall on the border of two bands:
+    -1.5%  word 'Large deviation'  drawing Large deviation | Deviation
+    -0.3%  word 'Deviation'  drawing Deviation | Normal range
+    +0.3%  word 'Deviation'  drawing Normal range | Deviation
+
+Same price, two name tags (deviation slider / assumed-price box)
+  1.000 USD   +0.0%  Normal range / Within peg
+  0.997 USD   -0.3%  Deviation / Within peg
+  0.996 USD   -0.4%  Deviation / Within peg
+  0.995 USD   -0.5%  Deviation / Caution
+  0.985 USD   -1.5%  Large deviation / Caution
+  0.982 USD   -1.8%  Large deviation / Caution
+  0.980 USD   -2.0%  Large deviation / Off peg
+  0.950 USD   -5.0%  Large deviation / Off peg
+  0.900 USD  -10.0%  Large deviation / Off peg

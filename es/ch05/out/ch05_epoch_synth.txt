@@ -1,0 +1,14 @@
+1) Diferencia de hora entre el último bloque y el finalizado (32 posiciones dentro de la época)
+   mínimo 768 s (12.8 min) | media 954 s (15.9 min) | máximo 1140 s (19.0 min)
+   ¿El «medido: aprox. 15 min» de la pantalla (900 s) está dentro del rango?: True
+   posición en que son 900 s: la ranura número 12 de la época
+2) Espera desde que la transacción entra al bloque hasta la finalidad
+   mínimo 768 s (12.8 min) | media 954 s (15.9 min) | máximo 1140 s (19.0 min)
+3) Comparación con la fórmula de la pantalla (bloques de confirmación x 12 s)
+     1 bloques =   12 s | posiciones finales dentro de este tiempo  0/32
+     2 bloques =   24 s | posiciones finales dentro de este tiempo  0/32
+    12 bloques =  144 s | posiciones finales dentro de este tiempo  0/32
+    32 bloques =  384 s | posiciones finales dentro de este tiempo  0/32
+    64 bloques =  768 s | posiciones finales dentro de este tiempo  1/32
+4) L2: suponiendo que el lote se publica a los 120 s y luego espera la finalidad en L1
+   mínimo 888 s (14.8 min) | máximo 1260 s (21.0 min) | valor de la pantalla 1200 s (20.0 min)

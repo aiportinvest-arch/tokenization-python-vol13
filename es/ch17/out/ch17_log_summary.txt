@@ -1,0 +1,8 @@
+Inicio     Total 3 · añadidos por mí 0 | Acceso de personas a fondos privados 1 | Bonos del Tesoro · MMF tokenizados 1 | Materias primas (oro, etc.) 1
+Vacío      Total 3 · añadidos por mí 0 | Acceso de personas a fondos privados 1 | Bonos del Tesoro · MMF tokenizados 1 | Materias primas (oro, etc.) 1
+Agregado   Total 4 · añadidos por mí 1 | Bonos del Tesoro y fondos del mercado monetario tokenizados 1 | Acceso de personas a fondos privados 1 | Bonos del Tesoro · MMF tokenizados 1 | Materias primas (oro, etc.) 1
+Primer tipo de la lista: Bonos del Tesoro y fondos del mercado monetario tokenizados / nombre en los primeros registros: Bonos del Tesoro · MMF tokenizados
+Color de etiquetas: [('Sin contrastar', 'warn'), ('Resumen de datos públicos (sin contrastar)', 'warn'), ('Datos de investigación (Verificado)', 'ok'), ('Datos de investigación (Verificado)', 'ok')]
+Opción 'Verificado (fuente)': ok / 'Sin contrastar': warn
+Con alias  Total 4 · añadidos por mí 1 | Bonos del Tesoro y fondos del mercado monetario tokenizados 2 | Acceso de personas a fondos privados 1 | Materias primas (oro, etc.) 1
+De 3 primeros registros, 1 coinciden letra por letra con un tipo: ['Materias primas (oro, etc.)']

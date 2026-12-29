@@ -1,0 +1,32 @@
+54 inputs x 10 routes = 540 cells, same as original 540
+
+Base inputs {'Eligible': 3, 'Conditional': 2, 'Restricted': 3, 'Unconfirmed': 2}
+  Eligible (-) Listed private credit fund (BDC)
+  Conditional (note) Interval fund
+  Eligible (-) Tender offer (public-offer-style redemption) fund
+  Conditional (note) Non-listed BDC
+  Restricted (eligibility) Tokenized private feeder (SCOPE-type)
+  Eligible (-) Tokenized Treasuries/MMF (BENJI-type)
+  Restricted (residence) Tokenized dollar yield (USDY-type)
+  Restricted (residence) Tokenized Treasury fund (BUIDL-type)
+  Unconfirmed (data) Tokenized private credit pool (Maple-type)
+  Unconfirmed (data) Private assets in retirement accounts (401(k))
+
+The next two list only rows that differ from base
+
+Only the horizon to 0 months {'Eligible': 2, 'Conditional': 3, 'Restricted': 3, 'Unconfirmed': 2}
+  Conditional (cash-out cycle) Interval fund
+  Conditional (cash-out cycle) Tender offer (public-offer-style redemption) fund
+  Conditional (cash-out cycle) Non-listed BDC
+
+Outside US, qualified purchaser, $6M {'Eligible': 5, 'Conditional': 2, 'Restricted': 1, 'Unconfirmed': 2}
+  Eligible (-) Tokenized private feeder (SCOPE-type)
+  Restricted (residence) Tokenized Treasuries/MMF (BENJI-type)
+  Eligible (-) Tokenized dollar yield (USDY-type)
+  Eligible (-) Tokenized Treasury fund (BUIDL-type)
+
+Inputs with the most 'Eligible': {'res': 'non', 'q': 2, 'amt': 6000000, 'hz': 6}
+'Eligible' although not cross-checked: ['Tender offer (public-offer-style redemption) fund']
+
+Base inputs with translated notes {'Eligible': 4, 'Conditional': 1, 'Restricted': 3, 'Unconfirmed': 2}
+  Conditional -> Eligible: Interval fund

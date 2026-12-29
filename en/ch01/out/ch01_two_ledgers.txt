@@ -1,0 +1,12 @@
+Names counted: A TokenLedger, B submitTx(, C produceBlock(, D verifyChain(
+file                 A   B   C   D
+ledger.js            2   0   1   1
+token.js             0  11   4   2
+protocol_view.js     0   2   0   0
+ledger_live.js       0   1   0   0
+
+Hours where all three clocks agree: 168 / 168
+Hours the bank is open: 40 / 168 = 23.8%
+Cash-out requested on each hour: mean wait 15.6 h, longest 64 h
+Request time with the longest wait: Fri 17:00
+Ledger finality: 36 s (three blocks), at any hour

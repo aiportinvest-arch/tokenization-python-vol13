@@ -1,0 +1,31 @@
+[normal] comisión 0.4 tUSD
+  bloque 0  + 0 s  submitted
+  bloque 1  +12 s  included
+  bloque 2  +24 s  included
+  bloque 3  +36 s  finalized
+  reintento: duplicado True, 1 tx, yo 899.6, destinatario 100
+[retraso] comisión 1.6 tUSD
+  bloque 0  + 0 s  submitted
+  bloque 1  +12 s  submitted
+  bloque 2  +24 s  submitted
+  bloque 3  +36 s  included
+  bloque 4  +48 s  included
+  bloque 5  +60 s  finalized
+  reintento: duplicado True, 1 tx, yo 898.4, destinatario 100
+[firma que no coincide]
+  status: rejected
+  err: BAD_SIGNATURE
+  pending: 0
+  sig: [0, 1]
+  seen: False
+  me: 1000
+[reintento tras el rechazo]
+  dup: False
+  status: included
+  amt: 0
+  me: 999.6
+  bob: 0
+[toyledger.py] submitted -> included -> included -> finalized
+  mismo orden que el libro de la pantalla: True
+  el reintento devuelve el mismo ID: True
+  yo 900.0 / destinatario 100.0 (sin comisión)

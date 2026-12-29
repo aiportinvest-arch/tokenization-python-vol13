@@ -1,0 +1,14 @@
+Primer intento de liquidar el lunes: PAUSED_STALE_NAV (antigüedad del NAV 66 h)
+Enviar 100 tUSD | finalidad | 36 s | finalized
+Suscribir 100 tUSD | finalidad | 36 s | finalized
+Reembolsar 50 partes | finalidad | 36 s | finalized
+Liquidación del reembolso | día hábil siguiente 09:00 | 237,492 s | claimable
+Cobro del reembolso | finalidad | 36 s | finalized
+Retirar 40 tUSD | finalidad | 36 s | finalized
+Depósito bancario | horario bancario | 0 s | bank_paid
+Partes suscritas 100.341159 | Cobrado por el reembolso 49.83 tUSD
+Hora final lun 09:01:12
+Dentro del libro 180 s, fuera del libro 237492 s
+Retiro pedido vie 15:00 -> depositado vie 15:00:00, 0 h después
+Retiro pedido vie 21:00 -> depositado lun 09:00:00, 60 h después
+Retiro pedido sáb 10:00 -> depositado lun 09:00:00, 47 h después

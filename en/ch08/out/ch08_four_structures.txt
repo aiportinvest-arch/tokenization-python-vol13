@@ -1,0 +1,15 @@
+7 weekdays x 24 hours x 3 conditions = 504 cases, same as JavaScript: 504
+A 1,000-dollar request on Friday 15:00 (request 7%, pool liquidity 40%)
+  mmf     paid 100.0% $  1000 | settle Mon 09:00 +3 d | deposit Tue 09:00 +4 d | elapsed 3.75 d
+  feeder  paid 100.0% $  1000 | settle Mon 09:00 +24 d | deposit Thu 09:00 +27 d | elapsed 26.75 d
+  bdc     paid  71.4% $   714 | settle Tue 09:00 +46 d | deposit Tue 09:00 +53 d | elapsed 52.75 d
+  pool    paid  40.0% $   400 | settle Mon 09:00 +3 d | deposit Tue 09:00 +4 d | elapsed 3.75 d
+The same MMF request, changing only the time
+  request Mon 08:00 -> settle Mon 09:00 -> deposit Tue 09:00 | 25 h
+  request Mon 09:00 -> settle Tue 09:00 -> deposit Wed 09:00 | 48 h
+  request Mon 15:00 -> settle Tue 09:00 -> deposit Wed 09:00 | 42 h
+  request Thu 15:00 -> settle Fri 09:00 -> deposit Mon 09:00 | 90 h
+  request Fri 08:00 -> settle Fri 09:00 -> deposit Mon 09:00 | 73 h
+  request Fri 15:00 -> settle Mon 09:00 -> deposit Tue 09:00 | 90 h
+  request Sat 12:00 -> settle Mon 09:00 -> deposit Tue 09:00 | 69 h
+  request Sun 23:00 -> settle Mon 09:00 -> deposit Tue 09:00 | 34 h

@@ -1,0 +1,15 @@
+fórmula | casilla 1, 2 → resultado | -50% a +50% | diferencia con Python
+Proporción USDT | 174.6, 284.5 → 61.371 | 30.685 ~ 92.056 | 0e+00
+USDS mensual | 3.27, 6.74 → -51.484 | -75.742 ~ -27.226 | 0e+00
+Fondo-SOFR | 4.3, 3.91 → 0.390 | -1.760 ~ 2.540 | 0e+00
+Desviación USDC | 0.999369, 1 → -0.063 | -50.032 ~ 49.905 | 0e+00
+Diferencia KRW | 1365, 1339.44 → 1.908 | -49.046 ~ 52.862 | 0e+00
+
+Valores iniciales del banco y del archivo de datos (token.json)
+Proporción USDT | datos 174.62, 284.5 → 61.378 | banco 61.371 | distinto
+USDS mensual | datos 3.27, 6.74 → -51.484 | banco -51.484 | igual
+Fondo-SOFR | datos 4.3, 3.91 → 0.390 | banco 0.390 | igual
+Desviación USDC | datos 0.999864, 1 → -0.014 | banco -0.063 | distinto
+Diferencia KRW | datos 1364, 1339.44 → 1.834 | banco 1.908 | distinto
+
+Proporción USDT con otro total (último valor de la serie, 2026-11-23: 283.21): 61.657%

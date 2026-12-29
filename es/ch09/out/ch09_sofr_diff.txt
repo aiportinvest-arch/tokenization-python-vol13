@@ -1,0 +1,22 @@
+SOFR 90 días hábiles: 2026-07-15 3.64% -> 2026-11-20 3.92%
+
+Tarjetas según el punto de reproducción
+   1/90 2026-07-15  3.64%  vs inicio +0.00  máx 3.64 mín 3.64
+   5/90 2026-07-21  3.61%  vs inicio -0.03  máx 3.64 mín 3.57
+  60/90 2026-10-07  3.88%  vs inicio +0.24  máx 3.90 mín 3.57
+  90/90 2026-11-20  3.92%  vs inicio +0.28  máx 3.97 mín 3.57
+
+La misma entrada, distinto punto de reproducción
+  entrada 2026-07-21  2026-10-07  2026-11-20
+  4.3     +0.69%p    +0.42%p    +0.38%p
+  3.9     +0.29%p    +0.02%p    -0.02%p
+  (nada)Sin confirmar  Sin confirmar  Sin confirmar
+
+Al contar la diferencia de una entrada de 3.9 en los 90 días hábiles
+  positivas 68 días, cero 8 días, negativas 14 días
+
+Cotejo del SOFR en los dos archivos de datos
+  2026-11-17: token.json 3.92  history.json 3.92  igual
+  2026-11-18: token.json 3.90  history.json 3.90  igual
+  2026-11-19: token.json 3.91  history.json 3.91  igual
+  último día: token.json 2026-11-19, history.json 2026-11-20

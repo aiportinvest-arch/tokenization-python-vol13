@@ -1,0 +1,12 @@
+pipeline/build_products.py prev {'write': [13], 'read': []} | word 'stale': 1
+pipeline/build_data.py prev {'write': [14], 'read': [19, 19]} | word 'stale': 2
+
+When the call fails
+  current code: {}
+  as promised: {'price': {'v': 1.0, 'as_of': 'earlier day', 'stale': True}}
+When the call worked but the item is not in the response
+  as promised: {}
+
+reload as-of date is the browser's date: True
+reads the response's update time (last_updated_at): False
+bars read the newly received values (PROD.live): False

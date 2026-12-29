@@ -1,0 +1,15 @@
+#1 prev 00000000  hash d016a0ca  tx 1
+#2 prev d016a0ca  hash 48b91d71  tx 2
+#3 prev 48b91d71  hash e41ba4fa  tx 0
+#4 prev e41ba4fa  hash d11b62ef  tx 1
+#5 prev d11b62ef  hash 8bc07542  tx 1
+Untouched chain: 0
+add one entry to the #2 transaction list -> 2, last hash same
+swap the order in #2 -> 2, last hash same
+edit #2 and recompute only #2's hash -> 3, last hash same
+edit #2 and recompute everything after -> 0, last hash changed
+remove empty block #3 -> 4, last hash same
+cut off the last block -> 0, last hash changed
+Change only b1's amount 100 -> 999 in the table -> 0 (the hash does not know amounts)
+Hashes of texts one period apart: 21907dfc31ca / 0a926631479d
+131 of 256 bits differ

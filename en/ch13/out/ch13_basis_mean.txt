@@ -1,0 +1,18 @@
+types with a value: 12, average 34.35
+Stablecoin: rank 1, vs average +695.3%
+average without rank 1: 12.64
+types above the average: ['Stablecoin', 'Spot crypto ETFs']
+
+Split by basis
+  Market cap: 1 type(s), average 273.23, first Stablecoin
+  Net assets: 1 type(s), average 77.70, first Spot crypto ETFs
+  TVL: 2 type(s), average 10.20, first Liquid staking token
+  Distribution: 8 type(s), average 5.12, first Tokenized Treasuries and money market funds
+as-of dates: ['2026-11-14', '2026-11-19', '2026-11-23', '2026-Q1~']
+
+bar width(%) linear    log
+   273.230   100.0  100.0  Stablecoin
+    77.700    28.4   90.0  Spot crypto ETFs
+    14.090     5.2   76.3  Tokenized Treasuries and money market funds
+     0.218     1.5   43.1  Real estate
+types drawn at the 1.5% minimum on the linear scale: 5

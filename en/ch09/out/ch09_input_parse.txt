@@ -1,0 +1,21 @@
+Expressions cut out: parseFloat(fundYield[k]) / isNaN(y)?null:y-sofr
+
+Typed text    Gap shown on screen
+  '4.3'       +0.38%p
+  ' 4.3 '     +0.38%p
+  '4.3%'      +0.38%p
+  '4,3'       +0.08%p
+  'about 4.3' Unconfirmed
+  ''          Unconfirmed
+  '-1'        -4.92%p
+  '430'       +426.08%p
+
+With strict reading
+  '4.3'       +0.38%p
+  ' 4.3 '     +0.38%p
+  '4.3%'      +0.38%p
+  '4,3'       Unconfirmed
+  'about 4.3' Unconfirmed
+  ''          Unconfirmed
+  '-1'        Unconfirmed
+  '430'       Unconfirmed

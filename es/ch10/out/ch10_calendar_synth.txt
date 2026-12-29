@@ -1,0 +1,20 @@
+Regla del sitio
+  vie 14:00 -> vie 14:00  (0 h)
+  vie 16:00 -> vie 16:00  (0 h)
+  vie 21:00 -> sem. sig. lun 09:00  (60 h)
+  espera promedio en las 168 horas de la semana 1: 15.6 h, máximo 64 h
+Lunes feriado
+  vie 14:00 -> vie 14:00  (0 h)
+  vie 16:00 -> vie 16:00  (0 h)
+  vie 21:00 -> sem. sig. mar 09:00  (84 h)
+  espera promedio en las 168 horas de la semana 1: 23.5 h, máximo 88 h
+Cierre a las 15
+  vie 14:00 -> vie 14:00  (0 h)
+  vie 16:00 -> sem. sig. lun 09:00  (65 h)
+  vie 21:00 -> sem. sig. lun 09:00  (60 h)
+  espera promedio en las 168 horas de la semana 1: 17.2 h, máximo 66 h
+24 horas
+  vie 14:00 -> vie 14:00  (0 h)
+  vie 16:00 -> vie 16:00  (0 h)
+  vie 21:00 -> vie 21:00  (0 h)
+  espera promedio en las 168 horas de la semana 1: 0.0 h, máximo 0 h

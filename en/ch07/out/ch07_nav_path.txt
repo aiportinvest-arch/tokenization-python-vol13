@@ -1,0 +1,16 @@
+constants read from the source: seed 20261123 | start 0.985 | days 30 | drift 0.45 | width 0.006
+last value 0.99655078 -> smallest-unit integer 996551 -> screen display 0.9966
+30-day low 0.9844 / high 0.9987
+mean daily move (expected value of the formula) 0.030% | largest daily rise 0.33%
+
+shares for a 100 tUSD subscription
+  divided by raw value 100346093 -> 100.3461 -> screen 100.35
+  divided by 0.9966    100341159 -> 100.3412 -> on screen it would be 100.34
+  difference 4934 smallest units
+amount for redeeming 50 shares 49827550 -> 49.83 tUSD
+
+range of raw values that display as 0.9966, and the shares then
+  raw 996550 | display 0.9966 | 100 tUSD -> 100.3462 (100.35)
+  raw 996551 | display 0.9966 | 100 tUSD -> 100.3461 (100.35)
+  raw 996600 | display 0.9966 | 100 tUSD -> 100.3412 (100.34)
+  raw 996649 | display 0.9966 | 100 tUSD -> 100.3362 (100.34)

@@ -1,0 +1,9 @@
+pasa  sin claves de traducción faltantes (de 203 base)
+pasa  sin coreano en inglés ni español
+pasa  sin marcadores sin rellenar
+pasa  existen las 202 claves que usa la plantilla
+      claves que la plantilla no usa: 1 (el build no las mira)
+pasa  sintaxis JavaScript, 15 archivos
+pasa  prueba compartida ALL PASS (10 checks)
+pasa  fecha base y fuente en 17 datos
+el código de salida sería 0

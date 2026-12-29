@@ -1,0 +1,16 @@
+constantes leídas del código: semilla 20261123 | inicio 0.985 | días 30 | deriva 0.45 | ancho 0.006
+último valor 0.99655078 -> entero en unidades mínimas 996551 -> en pantalla 0.9966
+mínimo 0.9844 / máximo 0.9987 en 30 días
+movimiento diario medio (valor esperado de la fórmula) 0.030% | mayor subida diaria 0.33%
+
+participaciones por una suscripción de 100 tUSD
+  dividido por el valor original 100346093 -> 100.3461 -> pantalla 100.35
+  dividido por 0.9966            100341159 -> 100.3412 -> en pantalla sería 100.34
+  diferencia 4934 unidades mínimas
+monto del rescate de 50 participaciones 49827550 -> 49.83 tUSD
+
+rango de valores originales que se ven como 0.9966, y las participaciones entonces
+  original 996550 | en pantalla 0.9966 | 100 tUSD -> 100.3462 (100.35)
+  original 996551 | en pantalla 0.9966 | 100 tUSD -> 100.3461 (100.35)
+  original 996600 | en pantalla 0.9966 | 100 tUSD -> 100.3412 (100.34)
+  original 996649 | en pantalla 0.9966 | 100 tUSD -> 100.3362 (100.34)

@@ -1,0 +1,24 @@
+Types grouped differently in book and screen: [('Infrastructure', 'Physical-backed', 'Private type')]
+
+Type | size | basis | 1 2 3 4 | standard.
+Commodities (gold, etc.) | 7.08 | Verified | Yes·Partial·Unconfirmed·Partial | 2
+Real estate | 0.2178 | Verified | Partial·Low·Unconfirmed·Partial | 1
+Art · collectibles | Unconfirmed | Not cross-checked | Unconfirmed·Low·Unconfirmed·Unconfirmed | 1
+Carbon credits | Unconfirmed | Not cross-checked | Partial·Partial·Unconfirmed·Unconfirmed | 2
+Infrastructure | Unconfirmed | Unconfirmed | Unconfirmed·Unconfirmed·Unconfirmed·Unconfirmed | 1
+Intellectual property · royalties | Unconfirmed | Unconfirmed | Unconfirmed·Unconfirmed·Unconfirmed·Unconfirmed | 1
+Private loans · private credit | 8.18 | Verified | Yes·Partial·Unconfirmed·Unconfirmed | 1
+Private funds · private equity (PE/VC) | 2.53 | Verified | Partial·Low·Unconfirmed·Unconfirmed | 1
+Receivables | 1.6 | Not cross-checked | Yes·Unconfirmed·Unconfirmed·Unconfirmed | 2
+Spot crypto ETFs | 77.7 | Not cross-checked | Yes·Yes·Yes·Unconfirmed | 3
+Liquid staking token | 18.8 | Not cross-checked | Yes·Partial·Unconfirmed·Partial | 2
+
+Of 11 types, size given 7, none 4
+ Size given, Verified ['Commodities (gold, etc.)', 'Real estate', 'Private loans · private credit', 'Private funds · private equity (PE/VC)']
+ Size given, Not cross-checked ['Receivables', 'Spot crypto ETFs', 'Liquid staking token']
+ Issuer: {'Yes': 5, 'Partial': 3, 'Unconfirmed': 3}
+ Liquidity: {'Partial': 4, 'Low': 3, 'Unconfirmed': 3, 'Yes': 1}
+ Legal status: {'Unconfirmed': 10, 'Yes': 1}
+ Custody: {'Partial': 3, 'Unconfirmed': 8}
+Types with a trend chart: [('Real estate', 3), ('Spot crypto ETFs', 2), ('Liquid staking token', 3)]
+Real estate trend ($M): [['09-15', 226.32], ['11-15', 212.9], ['11-23', 217.8]] -3.8%

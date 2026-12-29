@@ -1,0 +1,14 @@
+ 1. suscribir 100 sin verificar  -> NOT_VERIFIED      iguales
+ 2. suscribir 100 verificado     -> 100346093         iguales
+ 3. pedir rescate de 50          -> 1                 iguales
+ 4. reclamar antes de liquidar   -> BAD_STATE         iguales
+ 5. lunes 09:00, precio anterior -> PAUSED_STALE_NAV  iguales
+ 6. publicar precio del lunes    -> correcto          iguales
+ 7. liquidar otra vez            -> correcto          iguales
+ 8. cancelar tras liquidar       -> CANNOT_CANCEL     iguales
+ 9. reclama otra persona         -> BAD_STATE         iguales
+10. reclama el titular           -> 49827550          iguales
+11. reclamar una vez más         -> BAD_STATE         iguales
+final: mis tUSD 949.827550 | tUSD de la bóveda 2050.172450 | mis participaciones 50.346093 | emisión 50.346093
+¿igual que los saldos finales de ledger.js?: True
+viernes 15:00 -> lunes 09:00 = 66 horas, límite 48 horas

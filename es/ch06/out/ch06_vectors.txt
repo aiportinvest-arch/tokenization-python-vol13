@@ -1,0 +1,18 @@
+operaciones 50 | transacciones 13 | bloques 17
+fallida: solicitud r2 transfer | bloque 2 | NOT_VERIFIED | llamada transfer
+fallida: solicitud e2 escrow_claim | bloque 14 | BAD_SECRET | llamada escrow_claim
+IDs de solicitud enviados dos veces: ['r1'] -> quedan solo 13 transacciones
+hashes de bloque recalculados que coinciden 17/17 | transacciones fallidas dentro de bloques 2
+estado del escrow: {'e': 'claimed'} | tUSD de carol: 30.0
+--- node test/test_vectors.js (código de salida 0)
+PASS balances
+PASS supply
+PASS requests
+PASS txs
+PASS blocks
+PASS offramp
+PASS escrow
+PASS verify_chain
+PASS proceso de retiro (fuera de horario: esperar y procesar en día hábil)
+PASS tamper detected
+ALL PASS (10 checks)

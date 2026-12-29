@@ -1,0 +1,40 @@
+Totales del mismo día ($B). H = history.json, T = token.json
+   284.50  100.5% del total H  suma de la lista de monedas (T)
+   283.21  100.0% del total H  final de la serie total (H)
+   270.36   95.5% del total H  suma de 12 cadenas mayores (T)
+   268.38   94.8% del total H  suma de 8 cadenas mayores (H)
+   256.17   90.5% del total H  suma de 5 monedas mayores (H)
+
+Parte de Ethereum+Tron según el denominador
+  suma de 8 cadenas 83.0%
+  serie total 78.6%
+  suma de 12 cadenas (token.json) 81.8%
+
+La misma cadena en los dos archivos
+  Ethereum        128.21   129.54  +1.0%
+  Tron             92.92    93.11  +0.2%
+  BSC              13.19    13.88  +5.2%
+  Solana           13.07    13.33  +2.0%
+  Hyperliquid L1    5.88     5.90  +0.4%
+  Base              4.83     4.87  +0.8%
+  Arbitrum          4.26     4.35  +2.1%
+  Polygon           2.95     3.41  +15.6%
+
+Reparto del cambio de 90 días, -16.30B
+  moneda USDT             -8.39   51.5% del total
+  moneda USDC             -5.21   32.0% del total
+  moneda USDS             -3.35   20.5% del total
+  moneda DAI              -0.24    1.5% del total
+  moneda USDe             +0.80   -4.9% del total
+  moneda resto            +0.09   -0.5% del total
+  cadena Ethereum        -15.88   97.4% del total
+  cadena Solana           -1.70   10.5% del total
+  cadena Hyperliquid L1   -0.90    5.5% del total
+  cadena BSC              -0.50    3.1% del total
+  cadena Polygon          -0.11    0.7% del total
+  cadena Base             -0.10    0.6% del total
+  cadena Arbitrum         +0.33   -2.0% del total
+  cadena Tron             +1.30   -8.0% del total
+  cadena resto            +1.26   -7.7% del total
+
+máximo 2026-10-07 306.1B, el valor final está a -7.47%

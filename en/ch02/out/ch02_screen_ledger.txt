@@ -1,0 +1,11 @@
+block #1  tx 1  hash e254028a
+block #2  tx 1  hash 281ecd94
+block #3  tx 1  hash 6ad5b20a
+untouched chain -> 0
+forged added to #2 transaction list -> 2 (same as the tamper button)
+restored -> 0
+amount of the #2 transaction 5 -> 500 -> 0
+status of the #2 transaction set to failed -> 0
+add 900 to bob's balance -> 0
+Money carol received: name entry 5 tUSD, address entry 7 tUSD
+Total of all entries: 3000 tUSD

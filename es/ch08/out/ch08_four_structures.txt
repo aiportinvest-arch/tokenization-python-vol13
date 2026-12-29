@@ -1,0 +1,15 @@
+7 días x 24 horas x 3 condiciones = 504 casos, iguales a JavaScript: 504
+Solicitud de 1,000 dólares el viernes a las 15:00 (solicitado 7%, liquidez del pool 40%)
+  mmf     paga 100.0% $  1000 | liquida lun 09:00 +3 d | depósito mar 09:00 +4 d | transcurrido 3.75 d
+  feeder  paga 100.0% $  1000 | liquida lun 09:00 +24 d | depósito jue 09:00 +27 d | transcurrido 26.75 d
+  bdc     paga  71.4% $   714 | liquida mar 09:00 +46 d | depósito mar 09:00 +53 d | transcurrido 52.75 d
+  pool    paga  40.0% $   400 | liquida lun 09:00 +3 d | depósito mar 09:00 +4 d | transcurrido 3.75 d
+La misma solicitud en el MMF, cambiando solo la hora
+  solicita lun 08:00 -> liquida lun 09:00 -> depósito mar 09:00 | 25 h
+  solicita lun 09:00 -> liquida mar 09:00 -> depósito mié 09:00 | 48 h
+  solicita lun 15:00 -> liquida mar 09:00 -> depósito mié 09:00 | 42 h
+  solicita jue 15:00 -> liquida vie 09:00 -> depósito lun 09:00 | 90 h
+  solicita vie 08:00 -> liquida vie 09:00 -> depósito lun 09:00 | 73 h
+  solicita vie 15:00 -> liquida lun 09:00 -> depósito mar 09:00 | 90 h
+  solicita sáb 12:00 -> liquida lun 09:00 -> depósito mar 09:00 | 69 h
+  solicita dom 23:00 -> liquida lun 09:00 -> depósito mar 09:00 | 34 h

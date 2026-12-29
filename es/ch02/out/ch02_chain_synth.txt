@@ -1,0 +1,15 @@
+#1 ant. 00000000  hash d016a0ca  tx 1
+#2 ant. d016a0ca  hash 48b91d71  tx 2
+#3 ant. 48b91d71  hash e41ba4fa  tx 0
+#4 ant. e41ba4fa  hash d11b62ef  tx 1
+#5 ant. d11b62ef  hash 8bc07542  tx 1
+Cadena sin tocar: 0
+agregar una línea a la lista de #2 -> 2, último hash igual
+cambiar el orden en #2 -> 2, último hash igual
+editar #2 y recalcular solo el hash de #2 -> 3, último hash igual
+editar #2 y recalcular todo lo posterior -> 0, último hash cambió
+quitar el bloque vacío #3 -> 4, último hash igual
+cortar el último bloque -> 0, último hash cambió
+Cambiar solo el monto de b1, 100 -> 999 -> 0 (el hash no conoce montos)
+Hashes de textos que difieren en un punto: 4c6c47c9f677 / 84e4b248b583
+difieren 120 de 256 bits

@@ -1,0 +1,25 @@
+solicitud  procesado  espera
+vie 15:00  vie 15:00    0 h
+vie 16:00  vie 16:00    0 h
+vie 17:00  lun 09:00   64 h
+vie 21:00  lun 09:00   60 h
+sáb 10:00  lun 09:00   47 h
+dom 23:00  lun 09:00   10 h
+lun 08:00  lun 09:00    1 h
+mar 18:00  mié 09:00   15 h
+
+de las 168 horas de la semana, 40 se procesan al momento (23.8%)
+espera promedio 15.6 h, la más larga 64 h (solicitud del vie 17:00)
+
+Espera promedio por día (las 24 horas de ese día)
+  lun    5.7 h  ######
+  mar    5.7 h  ######
+  mié    5.7 h  ######
+  jue    5.7 h  ######
+  vie   19.7 h  ####################
+  sáb   45.5 h  ##############################################
+  dom   21.5 h  ######################
+
+Justo antes y después del cierre (pasos de 1 segundo)
+  vie 16:59:59 -> espera 0.00 h
+  vie 17:00:00 -> espera 64.00 h

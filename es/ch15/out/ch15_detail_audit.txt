@@ -1,0 +1,17 @@
+tipos 18
+  steps pide 4-5, hay 4-5, fuera ninguno
+  tech  pide 3-4, hay 3-4, fuera ninguno
+  exit  pide 3-4, hay 3-4, fuera ninguno
+  risks pide 4-5, hay 4-5, fuera ninguno
+  vs    pide 3-3, hay 3-3, fuera ninguno
+  ask   pide 4-5, hay 5-5, fuera ninguno
+Cifras, sin nombres de estándares: [('dep', '1:1'), ('stb', '$1'), ('stb', '$1'), ('stb', '$1'), ('stb', '$1'), ('stb', '$1'), ('stb', '24 h'), ('eq', '24 h'), ('eq', '24 h'), ('eq', '24 h'), ('re', '2º (secund.)'), ('re', '$100.16M,'), ('re', '$1.586B)'), ('pcred', '($10,000,'), ('pcred', '2023-05'), ('pcred', '$2M)'), ('pe', '2º (secund.)'), ('art', '2º (secund.)'), ('art', '2º (secund.)'), ('art', '2º (secund.)'), ('art', '2º (secund.)'), ('art', '2º (secund.)'), ('art', '2º (secund.)'), ('art', '2º (secund.)')]
+Tono de recomendación: 0 | direcciones de fuentes: 0
+Veces que escribió 'sin confirmar': {'ip': 22, 'infra': 21, 'recv': 10, 'art': 7, 'wal': 6, 'bond': 5, 'cetf': 5, 'pe': 4, 'stb': 3, 'eq': 3, 'gold': 3, 'carbon': 3, 'tsy': 2, 'dep': 2, 're': 2, 'pcred': 2, 'yield': 1, 'lst': 1}
+Fragmentos de texto: 749
+
+Pasos para convertir en efectivo: bienes raíces
+  [Titular] Verificar si es transferible
+  [Titular · Bolsa] Venta en bolsa secundaria
+  [Emisor · SPV] Reembolso por el emisor · venta de activos
+Resumen de infraestructura: Actualmente no hay datos de este tipo, por lo que no se describen sus características.

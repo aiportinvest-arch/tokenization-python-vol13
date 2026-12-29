@@ -1,0 +1,11 @@
+[all fine] items 2 · collect exit 0 · bundle exit 0
+[manual source blank] items 2 · collect exit 1 · bundle exit 0
+   - manual realestate: no as_of/source
+[manual date missing] items 1 · collect exit 1 · bundle exit 0
+   - manual treasury: no as_of/source
+[auto failed, old value exists] items 2 · collect exit 0 · bundle exit 0 · old value kept ['supply']
+   - supply: timed out
+[auto failed, no old value] items 1 · collect exit 0 · bundle exit 0
+   - supply: timed out
+[manual value wrong (140.0)] items 2 · collect exit 0 · bundle exit 0
+[JSON edited by hand] items caught when bundling: ['supply'] 1

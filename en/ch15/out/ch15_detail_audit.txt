@@ -1,0 +1,17 @@
+types 18
+  steps required 4-5, actual 4-5, outside none
+  tech  required 3-4, actual 3-4, outside none
+  exit  required 3-4, actual 3-4, outside none
+  risks required 4-5, actual 4-5, outside none
+  vs    required 3-3, actual 3-3, outside none
+  ask   required 4-5, actual 5-5, outside none
+Numbers, standard names left out: [('dep', '1:1'), ('stb', '$1'), ('stb', '$1'), ('stb', '$1'), ('stb', '$1'), ('stb', '$1'), ('stb', '24 h'), ('eq', '24 h'), ('eq', '24 h'), ('eq', '24 h'), ('re', '2nd(ary)'), ('re', '$100.16M,'), ('re', '$1.586B)'), ('pcred', '($10,000,'), ('pcred', '2023-05'), ('pcred', '$2M)'), ('pe', '2nd(ary)'), ('art', '2nd(ary)'), ('art', '2nd(ary)'), ('art', '2nd(ary)'), ('art', '2nd(ary)'), ('art', '2nd(ary)'), ('art', '2nd(ary)'), ('art', '2nd(ary)')]
+Recommending tone: 0 | source addresses: 0
+Times 'unconfirmed' was written: {'ip': 22, 'infra': 21, 'recv': 10, 'art': 7, 'wal': 6, 'bond': 5, 'cetf': 5, 'pe': 4, 'stb': 3, 'eq': 3, 'gold': 3, 'carbon': 3, 'tsy': 2, 'dep': 2, 're': 2, 'pcred': 2, 'yield': 1, 'lst': 1}
+Text pieces: 749
+
+Real estate cash-out steps
+  [Holder] Check if transferable
+  [Holder · Exchange] Secondary exchange sale
+  [Issuer · SPV] Issuer redemption · asset disposal
+Infrastructure summary: There is currently no data for this type, so its features are not described.

@@ -1,0 +1,25 @@
+[Cash box]
+  Deposit token
+    size no aggregate · basis Not cross-checked · access limited · liquidity Partial · custody Yes
+  Stablecoin
+    size 273.23B(Market cap (circulating supply), 2026-11-23) · basis Verified · access Unconfirmed · liquidity Partial · custody Unconfirmed
+  Tokenized Treasuries and money market funds
+    size 14.09B(Distribution (Distributed), 2026-11-23) · basis Verified · access partly possible · liquidity Partial · custody Unconfirmed
+[Crypto box]
+  Spot crypto ETFs
+    size 77.7B(Net assets (AUM), 2026-11-19) · basis Not cross-checked · access Unconfirmed · liquidity Yes · custody Unconfirmed
+  Liquid staking token
+    size 18.8B(TVL, 2026-11-14) · basis Not cross-checked · access Unconfirmed · liquidity Partial · custody Partial
+  Yield-bearing stablecoin
+    size 4.71B(Distribution (Active Strategies), 2026-11-23) · basis Verified · access Unconfirmed · liquidity Partial · custody Partial
+[Private box]
+  Private loans · private credit
+    size 8.18B(Distribution (Distributed), 2026-11-23) · basis Verified · access limited · liquidity Partial · custody Unconfirmed
+  Private funds · private equity (PE/VC)
+    size 2.53B(Distribution (Distributed), 2026-11-23) · basis Verified · access Unconfirmed · liquidity Low · custody Unconfirmed
+  Infrastructure
+    size no aggregate · basis Unconfirmed · access Unconfirmed · liquidity Unconfirmed · custody Unconfirmed
+
+Of nine types, custody 'Unconfirmed' in 6: Stablecoin, Tokenized Treasuries and money market funds, Spot crypto ETFs, Private loans · private credit, Private funds · private equity (PE/VC), Infrastructure
+Liquidity 'Yes': ['Spot crypto ETFs']
+Sized types use 5 tally methods → no total is made: Distribution (Active Strategies) / Distribution (Distributed) / Market cap (circulating supply) / Net assets (AUM) / TVL

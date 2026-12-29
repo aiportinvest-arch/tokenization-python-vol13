@@ -1,0 +1,10 @@
+¿cambió? | ¿cuadra? | distancia a la fórmula | pantalla
+pasa | pasa | 0.000 pp | correcto
+pasa | FALLA | 4.000 pp | numerador/denominador al revés
+FALLA | FALLA | 2.000 pp | falta ×100
+pasa | FALLA | 0.200 pp | tipo de un día atrás (1303)
+pasa | pasa | 0.000 pp | tipo algo distinto (1300.5)
+FALLA | pasa | 0.000 pp | ignora la entrada (2.0 fijo)
+pasa | FALLA | 4.000 pp | signo invertido
+Fallas atrapadas de 6: ¿cambió? 2, ¿cuadra? 4
+El redondeo a un decimal difiere a lo más 0.05 pp; la tolerancia 0.06 no bloquea una pantalla correcta.

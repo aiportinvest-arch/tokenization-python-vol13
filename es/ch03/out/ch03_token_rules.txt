@@ -1,0 +1,19 @@
+[Bloque 1] enviar ambos tokens a la misma persona
+  tUSD 10 -> carol: included
+  tSEC 10 -> carol: failed NOT_VERIFIED
+  tSEC 10 -> bob: included
+  saldo tUSD {'alice': 90.0, 'bob': 0.0, 'carol': 10.0}
+  saldo tSEC {'alice': 40.0, 'bob': 10.0, 'carol': 0.0}
+Un emisor fuera de la lista pone una prueba: UNTRUSTED_ISSUER
+
+Elegibles tras quitar emisor1: nadie | registros de prueba que quedan 2
+[Bloque 2] después de quitar el emisor
+  tSEC 5 -> alice: failed SENDER_NOT_VERIFIED
+  tUSD 5 -> alice: included
+  saldo tUSD {'alice': 95.0, 'bob': 0.0, 'carol': 5.0}
+  saldo tSEC {'alice': 40.0, 'bob': 10.0, 'carol': 0.0}
+
+Orden de revisión (qué se atrapa primero cuando fallan varias cosas)
+  monto 0, sin elegibilidad -> BAD_AMOUNT
+  saldo corto, sin elegibilidad -> INSUFFICIENT
+  el que envía no es elegible -> SENDER_NOT_VERIFIED

@@ -1,0 +1,16 @@
+tSEC 10 fuera de la lista        Python NOT_VERIFIED  ledger.js NOT_VERIFIED  iguales
+enviar 500, más que el saldo     Python INSUFFICIENT  ledger.js INSUFFICIENT  iguales
+enviar 0 tUSD                    Python BAD_AMOUNT    ledger.js BAD_AMOUNT    iguales
+escrow 1: secreto equivocado     Python BAD_SECRET    ledger.js BAD_SECRET    iguales
+escrow 1: secreto correcto       Python correcto      ledger.js correcto      iguales
+escrow 1: reclamar otra vez      Python BAD_STATE     ledger.js BAD_STATE     iguales
+escrow 2: reembolso antes        Python CANNOT_REFUND ledger.js CANNOT_REFUND iguales
+escrow 2: reclamo tras vencer    Python EXPIRED       ledger.js EXPIRED       iguales
+escrow 2: reembolso tras vencer  Python correcto      ledger.js correcto      iguales
+tUSD al final: yo 70.00 | carol 30.00 | ESCROW 0.00 | las dos implementaciones coinciden: True
+Recuperación con guardianes (solo en el libro de juguete de Python)
+  ejecutar antes de aprobar    NOT_ENOUGH_APPROVALS
+  aprobación de alguien ajeno  NOT_GUARDIAN
+  g1 aprobó dos veces          NOT_ENOUGH_APPROVALS
+  justo tras aprobar g2        TIME_LOCK
+  24 horas después             correcto

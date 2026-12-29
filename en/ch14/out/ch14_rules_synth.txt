@@ -1,0 +1,12 @@
+product | price | mcap($M) | bar
+big product | 1.0 | 2,870.0 | drawn
+tiny product | 0.001 | 0.0 | left out
+response with market cap 0 | 0.001 | No live value | left out
+response with empty price | No live value | No live value | left out
+id not in the response | No live value | No live value | left out
+no id | No live value | No live value | left out
+
+corrected label
+  big product → $2,870.0M
+  tiny product → under $0.1M
+  response with market cap 0 → No live value

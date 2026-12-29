@@ -1,0 +1,16 @@
+18 tipos x cuatro preguntas = 72 casillas
+  Emisor        Sí 12 · Parcial 3 · Sin confirmar 3 · Bajo 0
+  Liquidez      Sí 1 · Parcial 10 · Sin confirmar 4 · Bajo 3
+  Estatus legal Sí 2 · Parcial 1 · Sin confirmar 15 · Bajo 0
+  Custodia      Sí 1 · Parcial 4 · Sin confirmar 13 · Bajo 0
+  Total         Sí 16 · Parcial 18 · Sin confirmar 35 · Bajo 3
+
+Tipos con acceso individual parcialmente posible (some)
+  Bonos del Tesoro y fondos del mercado monetario tokenizados: Emisor Sí · Liquidez Parcial · Estatus legal Sí · Custodia Sin confirmar
+Las cuatro casillas en 'Sí': ninguno
+Las cuatro casillas 'Sin confirmar': Infraestructura, Propiedad intelectual · regalías
+
+Primeros registros de los avisos de cambios
+  2026-03-30 | Acceso de personas a fondos privados | estado Resumen de datos públicos (sin contrastar) | igual a un nombre de tipo False | en manual.json False | en token.json False
+  2026-11-23 | Bonos del Tesoro · MMF tokenizados | estado Datos de investigación (Verificado) | igual a un nombre de tipo False | en manual.json False | en token.json False
+  2026-11-23 | Materias primas (oro, etc.) | estado Datos de investigación (Verificado) | igual a un nombre de tipo True | en manual.json False | en token.json False

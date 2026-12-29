@@ -1,0 +1,18 @@
+[límite 60 part. | solicitudes [80, 40] | precio 1.000000] igual que ledger.js: True
+  ciclo 1 en cola 120.000000 | 40.000000 part. -> 40.000000 tUSD (partial) / 20.000000 part. -> 20.000000 tUSD (partial)
+         total pagado 60000000 unidades mínimas, falta para el límite 0
+  ciclo 2 en cola 60.000000 | 40.000000 part. -> 40.000000 tUSD (claimable) / 20.000000 part. -> 20.000000 tUSD (claimable)
+         total pagado 60000000 unidades mínimas, falta para el límite 0
+[límite 100 part. | solicitudes [150, 20] | precio 1.040000] igual que ledger.js: True
+  ciclo 1 en cola 170.000000 | 88.235294 part. -> 91.764705 tUSD (partial) / 11.764705 part. -> 12.235293 tUSD (partial)
+         total pagado 99999999 unidades mínimas, falta para el límite 1
+  ciclo 2 en cola 70.000001 | 61.764706 part. -> 64.235294 tUSD (claimable) / 8.235295 part. -> 8.564706 tUSD (claimable)
+         total pagado 70000001 unidades mínimas, falta para el límite 0
+[límite 60 part. | solicitudes [80, 40] | precio 0.996551] igual que ledger.js: True
+  ciclo 1 en cola 120.000000 | 40.000000 part. -> 39.862040 tUSD (partial) / 20.000000 part. -> 19.931020 tUSD (partial)
+         total pagado 60000000 unidades mínimas, falta para el límite 0
+  ciclo 2 en cola 60.000000 | 40.000000 part. -> 39.862040 tUSD (claimable) / 20.000000 part. -> 19.931020 tUSD (claimable)
+         total pagado 60000000 unidades mínimas, falta para el límite 0
+[Si se aplaza el reclamo] límite 60, solicitudes [80, 40], solo reclama el inversor 2
+  ciclo 1 cola que entra en la liquidación 120.00 | inversor 1 partial | inversor 2 partial
+  ciclo 2 cola que entra en la liquidación 20.00 | inversor 1 partial | inversor 2 claimable

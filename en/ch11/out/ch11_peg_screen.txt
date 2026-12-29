@@ -1,0 +1,22 @@
+code constant USDC 0.999369 -> deviation -0.063%
+times the constant appears: 2
+lines that overwrite AN.peg with the data file: 0
+
+Prices and deviations in the data file
+  USDT  0.99871 USD  -0.129%  supply 174.62B
+  USDC  0.99986 USD  -0.014%  supply 68.73B
+  USDe  0.99971 USD  -0.029%  supply 4.86B
+  DAI   1.00003 USD  +0.003%  supply 4.53B
+  USDS  1.00013 USD  +0.013%  supply 3.27B
+
+Slider (rate 1,339.44)
+  +1.0%  $101.00  135,283 KRW
+  +0.0%  $100.00  133,944 KRW
+  -0.3%  $99.70  133,542 KRW
+  -1.5%  $98.50  131,935 KRW
+  -3.0%  $97.00  129,926 KRW
+  -5.0%  $95.00  127,247 KRW
+
+domestic 1,364 / rate 1,339.44 - 1 = +1.834%
+rate date 2026-11-20, domestic price date 2026-11-23
+the end date of the time-difference calculation is written in the code: 2026-11-23

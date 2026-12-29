@@ -1,0 +1,17 @@
+USDT 0.99871 USD, rate 1,339.44, domestic price 1,364 KRW
+  gap on screen     +1.834%
+  dollar deviation  -0.129%
+  domestic premium  +1.965%
+  multiplied back   +1.834%
+
+If the rate had moved after publication (domestic price fixed)
+  rate -1.0% (1,326.05) -> gap +2.86%
+  rate -0.5% (1,332.74) -> gap +2.35%
+  rate +0.0% (1,339.44) -> gap +1.83%
+  rate +0.5% (1,346.14) -> gap +1.33%
+  rate +1.0% (1,352.83) -> gap +0.83%
+  rate +1.5% (1,359.53) -> gap +0.33%
+  rate at which the gap is 0: 1,364.00 KRW, +1.83% from the published value
+
+If the dollar deviation is -5% and the domestic premium stays
+  theoretical domestic price 1,297 KRW, -3.13% vs the rate

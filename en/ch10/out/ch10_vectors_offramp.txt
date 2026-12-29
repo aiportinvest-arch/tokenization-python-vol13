@@ -1,0 +1,13 @@
+Cash-out scene in the vectors
+   setclock day 4 Fri 18:00
+   offproc expect []
+   setclock day 7 Mon 10:00
+   offproc expect [1]
+Python     [[], [1]] window balance 40 state bank_paid
+JavaScript [[], [1]]
+all three values equal: True
+
+Times of the last three blocks
+  #15 399,768 (day 4 Fri 15:02) 12 s after the previous block
+  #16 399,780 (day 4 Fri 15:03) 12 s after the previous block
+  #17 640,800 (day 7 Mon 10:00) 241,020 s after the previous block

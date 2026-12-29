@@ -1,0 +1,25 @@
+[Casilla: Efectivo]
+  Token de depósito
+    tamaño sin total · respaldo Sin contrastar · acceso limitado · liquidez Parcial · custodia Sí
+  Stablecoin
+    tamaño 273.23B(Capitalización de mercado (oferta circulante), 2026-11-23) · respaldo Verificado · acceso Sin confirmar · liquidez Parcial · custodia Sin confirmar
+  Bonos del Tesoro y fondos del mercado monetario tokenizados
+    tamaño 14.09B(Distribución (Distributed), 2026-11-23) · respaldo Verificado · acceso parcialmente posible · liquidez Parcial · custodia Sin confirmar
+[Casilla: Criptoactivos]
+  ETF spot de criptoactivos
+    tamaño 77.7B(Activos netos (AUM), 2026-11-19) · respaldo Sin contrastar · acceso Sin confirmar · liquidez Sí · custodia Sin confirmar
+  Token de staking líquido
+    tamaño 18.8B(TVL, 2026-11-14) · respaldo Sin contrastar · acceso Sin confirmar · liquidez Parcial · custodia Parcial
+  Stablecoin con rendimiento
+    tamaño 4.71B(Distribución (Active Strategies), 2026-11-23) · respaldo Verificado · acceso Sin confirmar · liquidez Parcial · custodia Parcial
+[Casilla: Privada]
+  Préstamos privados · crédito privado
+    tamaño 8.18B(Distribución (Distributed), 2026-11-23) · respaldo Verificado · acceso limitado · liquidez Parcial · custodia Sin confirmar
+  Fondos privados · capital privado (PE/VC)
+    tamaño 2.53B(Distribución (Distributed), 2026-11-23) · respaldo Verificado · acceso Sin confirmar · liquidez Bajo · custodia Sin confirmar
+  Infraestructura
+    tamaño sin total · respaldo Sin confirmar · acceso Sin confirmar · liquidez Sin confirmar · custodia Sin confirmar
+
+De nueve tipos, custodia 'Sin confirmar' en 6: Stablecoin, Bonos del Tesoro y fondos del mercado monetario tokenizados, ETF spot de criptoactivos, Préstamos privados · crédito privado, Fondos privados · capital privado (PE/VC), Infraestructura
+Liquidez 'Sí': ['ETF spot de criptoactivos']
+Hay 5 métodos de conteo → no se hace un total: Activos netos (AUM) / Capitalización de mercado (oferta circulante) / Distribución (Active Strategies) / Distribución (Distributed) / TVL

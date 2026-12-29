@@ -1,0 +1,26 @@
+Filas de la pantalla de vacíos y fuentes: 8 {'Vacío': 5, 'No construido': 2, 'Valor sustituto': 1}
+  buscar 'rwa.xyz' → 1 ['Recopilación automática de valores de rwa.xyz']
+  buscar 'comisión' → 1 ['Comisión real promedio por cadena']
+  buscar 'individual' → 0 []
+
+Contraste por tipo (verificado · corregido · parte sin confirmar / productos)
+  Bonos del Tesoro y fondos del mercado monetario tokenizados: 2·3·0 / 5
+  Token de depósito: 0·2·0 / 2
+  Stablecoin: 0·5·0 / 5
+  Acciones y ETF tokenizados: 0·3·1 / 4
+  Bonos tokenizados (incluye fuera de EE. UU.): 1·2·1 / 4
+  Materias primas (oro, etc.): 2·1·0 / 3
+  Bienes raíces: 0·3·2 / 5
+  Préstamos privados · crédito privado: 0·3·2 / 5
+  Fondos privados · capital privado (PE/VC): 0·0·3 / 3
+  Infraestructura: 0·0·0 / 0  ← fuera de las barras
+  Arte · coleccionables: 1·1·0 / 2
+  Créditos de carbono: 0·3·1 / 4
+  Cuentas por cobrar: 0·3·0 / 3
+  Propiedad intelectual · regalías: 0·2·0 / 2
+  Stablecoin con rendimiento: 0·3·0 / 3
+  Token de staking líquido: 0·3·1 / 4
+  ETF spot de criptoactivos: 4·1·0 / 5
+  Acciones tokenizadas en billeteras: 0·3·0 / 3
+Total 62: verificados 10(16%) · corregidos 41(66%) · parte sin confirmar 11(18%)
+Productos sin el campo de contraste (vf): 0

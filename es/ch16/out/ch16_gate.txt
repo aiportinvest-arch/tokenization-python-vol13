@@ -1,0 +1,18 @@
+pide tope | 1er trim.: pagado, en cola | cola T8 | original
+  7% 5% |   71%  2.0%p |  16.0% | igual
+  3% 5% |  100%  0.0%p |   0.0% | igual
+ 10% 7% |   70%  3.0%p |  24.0% | igual
+ 12% 5% |   42%  7.0%p |  56.0% | igual
+  5% 5% |  100%  0.0%p |   0.0% | igual
+
+Solicitud 7%, tope 5%: parte recibida de toda la cola
+ T1 cola+solicitud nueva    7% →  71%
+ T2 cola+solicitud nueva    9% →  56%
+ T3 cola+solicitud nueva   11% →  45%
+ T4 cola+solicitud nueva   13% →  38%
+ T5 cola+solicitud nueva   15% →  33%
+ T6 cola+solicitud nueva   17% →  29%
+ T7 cola+solicitud nueva   19% →  26%
+ T8 cola+solicitud nueva   21% →  24%
+
+Caso: solicitado 13.0, en cola 4.6 → pagado 65% (texto en pantalla: cerca de 2/3)

@@ -1,0 +1,14 @@
+casilla  serie completa      serie con hueco
+   0     2030-01-01 100    2030-01-01 100
+   1     2030-01-02 101    2030-01-02 101
+   2     2030-01-03 102    2030-01-04 103
+   3     2030-01-04 103    2030-01-05 104
+   4     2030-01-05 104    2030-01-06 105
+   5     2030-01-06 105    ninguno
+
+entradas automáticas: 9  con keep: 8
+entradas sin keep: stable.count
+¿build_history.py lee el history.json anterior?: False
+¿se guarda antes de decidir el código de salida?: True
+
+archivos app/*.js que leen stale: ninguno

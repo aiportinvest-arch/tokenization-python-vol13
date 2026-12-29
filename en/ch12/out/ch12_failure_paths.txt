@@ -1,0 +1,14 @@
+slot     complete series     series with a gap
+   0     2030-01-01 100    2030-01-01 100
+   1     2030-01-02 101    2030-01-02 101
+   2     2030-01-03 102    2030-01-04 103
+   3     2030-01-04 103    2030-01-05 104
+   4     2030-01-05 104    2030-01-06 105
+   5     2030-01-06 105    none
+
+automatic items: 9  items with keep: 8
+items without keep: stable.count
+does build_history.py read the previous history.json: False
+does saving come before the exit-code check: True
+
+app/*.js files that read stale: none

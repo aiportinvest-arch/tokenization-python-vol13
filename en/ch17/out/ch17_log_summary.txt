@@ -1,0 +1,8 @@
+Start      Total 3 · added by me 0 | Private fund access for individuals 1 | Tokenized Treasuries · MMF 1 | Commodities (gold, etc.) 1
+Empty text Total 3 · added by me 0 | Private fund access for individuals 1 | Tokenized Treasuries · MMF 1 | Commodities (gold, etc.) 1
+After add  Total 4 · added by me 1 | Tokenized Treasuries and money market funds 1 | Private fund access for individuals 1 | Tokenized Treasuries · MMF 1 | Commodities (gold, etc.) 1
+First type in the list: Tokenized Treasuries and money market funds / name in first records: Tokenized Treasuries · MMF
+Tag colors: [('Not cross-checked', 'warn'), ('Public data summary (not cross-checked)', 'warn'), ('Research data (Verified)', 'ok'), ('Research data (Verified)', 'ok')]
+Option 'Verified (source)': ok / 'Not cross-checked': warn
+With alias Total 4 · added by me 1 | Tokenized Treasuries and money market funds 2 | Private fund access for individuals 1 | Commodities (gold, etc.) 1
+Of 3 first records, 1 match a type name to the letter: ['Commodities (gold, etc.)']

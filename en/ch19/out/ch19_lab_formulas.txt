@@ -1,0 +1,15 @@
+formula | box 1, box 2 → result | -50% to +50% | gap to Python
+USDT share | 174.6, 284.5 → 61.371 | 30.685 ~ 92.056 | 0e+00
+USDS monthly | 3.27, 6.74 → -51.484 | -75.742 ~ -27.226 | 0e+00
+Fund-SOFR | 4.3, 3.91 → 0.390 | -1.760 ~ 2.540 | 0e+00
+USDC deviation | 0.999369, 1 → -0.063 | -50.032 ~ 49.905 | 0e+00
+KRW difference | 1365, 1339.44 → 1.908 | -49.046 ~ 52.862 | 0e+00
+
+Bench defaults vs. values in the data file (token.json)
+USDT share | data 174.62, 284.5 → 61.378 | bench 61.371 | differs
+USDS monthly | data 3.27, 6.74 → -51.484 | bench -51.484 | same
+Fund-SOFR | data 4.3, 3.91 → 0.390 | bench 0.390 | same
+USDC deviation | data 0.999864, 1 → -0.014 | bench -0.063 | differs
+KRW difference | data 1364, 1339.44 → 1.834 | bench 1.908 | differs
+
+USDT share over another total (last value of the series, 2026-11-23: 283.21): 61.657%

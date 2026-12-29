@@ -1,0 +1,18 @@
+operations 50 | transactions 13 | blocks 17
+failed: request r2 transfer | block 2 | NOT_VERIFIED | call transfer
+failed: request e2 escrow_claim | block 14 | BAD_SECRET | call escrow_claim
+request IDs submitted twice: ['r1'] -> only 13 transactions remain
+recomputed block hashes match 17/17 | failed transactions inside blocks 2
+escrow state: {'e': 'claimed'} | carol's tUSD: 30.0
+--- node test/test_vectors.js (exit code 0)
+PASS balances
+PASS supply
+PASS requests
+PASS txs
+PASS blocks
+PASS offramp
+PASS escrow
+PASS verify_chain
+PASS off-ramp process (outside business hours: wait, then process on a business day)
+PASS tamper detected
+ALL PASS (10 checks)

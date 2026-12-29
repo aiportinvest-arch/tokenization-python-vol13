@@ -1,0 +1,26 @@
+Validadores dibujados
+    pública 5 | con permisos 4
+Bloques posteriores para la finalidad
+    pública 2 | con permisos 1
+Bloques desde el envío hasta la finalidad
+    pública 3 | con permisos 2
+Comisión (baja/normal/alta/retraso)
+    pública [0.1, 0.4, 1.6, 1.6] | con permisos [0, 0, 0, 0]
+tUSD 10 -> dirección fuera de la lista
+    pública included | con permisos included
+Comisión de esa transacción
+    pública 0.4 | con permisos 0
+tSEC 10 -> dirección fuera de la lista
+    pública failed NOT_VERIFIED | con permisos failed NOT_VERIFIED
+¿La fallida cambió algún saldo?
+    pública False | con permisos False
+
+Tabla de funciones: 13 entradas, gas de transfer 51000 unidades
+Comisión mostrada: 0.4 = base 0.32 + prioridad 0.08
+Valor de una unidad de gas: 7.843 millonésimas de 1 tUSD
+
+Orden de revisión del libro de la pantalla
+  monto 0 -> BAD_AMOUNT
+  saldo corto + sin elegibilidad -> INSUFFICIENT
+  congelada + sin elegibilidad -> FROZEN
+  pausa + congelada + sin elegibilidad -> PAUSED

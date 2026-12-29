@@ -1,0 +1,10 @@
+escena | estado | motivo | bloque | comisión anotada | comisión cobrada de verdad
+- tUSD 100 -> dirección fuera de la lista | included | - | 1 | 0.40 | 0.40
+- tSEC 10 -> dirección fuera de la lista | failed | NOT_VERIFIED | 2 | 0.40 | 0.00
+- tUSD 5000 (más que el saldo) | failed | INSUFFICIENT | 3 | 0.40 | 0.00
+- contenido alterado tras firmar | rejected | BAD_SIGNATURE | - | 0.00 | 0.00
+- tUSD 50, ID de solicitud same | included | - | 4 | 0.40 | 0.40
+- reenvío con el mismo ID | duplicada | - | 4 | 0.40 | 0.00
+- enviar con la clave perdida | no se pudo firmar | KEY_LOST | - | 0.00 | 0.00
+mis tUSD 849.2 | tUSD en la dirección fuera de la lista 100.0 | cuenta de comisiones 0.8
+verificación de firmas 4/5 | bloques 6 | revisión de la cadena de hashes (0 = bien) 0

@@ -1,0 +1,12 @@
+pipeline/build_products.py prev {'escritura': [13], 'lectura': []} | palabra 'stale': 1
+pipeline/build_data.py prev {'escritura': [14], 'lectura': [19, 19]} | palabra 'stale': 2
+
+Cuando falla la llamada
+  código actual: {}
+  según lo prometido: {'price': {'v': 1.0, 'as_of': 'día anterior', 'stale': True}}
+Cuando la llamada funcionó pero no viene en la respuesta
+  según lo prometido: {}
+
+la fecha al volver a cargar es la del navegador: True
+se lee la hora de actualización (last_updated_at): False
+las barras leen los valores nuevos (PROD.live): False

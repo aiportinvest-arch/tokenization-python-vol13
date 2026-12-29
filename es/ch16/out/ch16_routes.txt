@@ -1,0 +1,32 @@
+54 entradas x 10 vías = 540 casillas, igual que el original 540
+
+Datos base {'Posible': 3, 'Condicional': 2, 'Restringido': 3, 'Sin confirmar': 2}
+  Posible (-) Fondo de crédito privado cotizado (BDC)
+  Condicional (nota) Fondo de intervalo
+  Posible (-) Fondo de oferta de compra (reembolso tipo oferta pública)
+  Condicional (nota) BDC no cotizado
+  Restringido (requisitos) Feeder privado con tokenización (tipo SCOPE)
+  Posible (-) Bonos del Tesoro/MMF con tokenización (tipo BENJI)
+  Restringido (residencia) Rendimiento en dólares con tokenización (tipo USDY)
+  Restringido (residencia) Fondo del Tesoro con tokenización (tipo BUIDL)
+  Sin confirmar (datos) Pool de crédito privado con tokenización (tipo Maple)
+  Sin confirmar (datos) Activos privados en cuentas de jubilación (401(k))
+
+Las dos siguientes muestran solo filas distintas de la base
+
+Solo el plazo a 0 meses {'Posible': 2, 'Condicional': 3, 'Restringido': 3, 'Sin confirmar': 2}
+  Condicional (ciclo de cobro) Fondo de intervalo
+  Condicional (ciclo de cobro) Fondo de oferta de compra (reembolso tipo oferta pública)
+  Condicional (ciclo de cobro) BDC no cotizado
+
+Fuera de EE. UU., comprador calificado, $6M {'Posible': 5, 'Condicional': 2, 'Restringido': 1, 'Sin confirmar': 2}
+  Posible (-) Feeder privado con tokenización (tipo SCOPE)
+  Restringido (residencia) Bonos del Tesoro/MMF con tokenización (tipo BENJI)
+  Posible (-) Rendimiento en dólares con tokenización (tipo USDY)
+  Posible (-) Fondo del Tesoro con tokenización (tipo BUIDL)
+
+Datos con más 'Posible': {'res': 'non', 'q': 2, 'amt': 6000000, 'hz': 6}
+'Posible' aunque sin contrastar: ['Fondo de oferta de compra (reembolso tipo oferta pública)']
+
+Datos base con las notas traducidas {'Posible': 4, 'Condicional': 1, 'Restringido': 3, 'Sin confirmar': 2}
+  Condicional -> Posible: Fondo de intervalo

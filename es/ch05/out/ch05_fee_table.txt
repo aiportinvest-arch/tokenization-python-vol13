@@ -1,0 +1,25 @@
+1) Comisión = gas x precio (gwei) x 1e-9 (ETH)
+    21,000  Ethereum L1 1.83e-6 | Base (L2) 1.05e-7 | Arbitrum One 4.20e-7
+    65,000  Ethereum L1 5.66e-6 | Base (L2) 3.25e-7 | Arbitrum One 1.30e-6
+   150,000  Ethereum L1 1.31e-5 | Base (L2) 7.50e-7 | Arbitrum One 3.00e-6
+   casillas que difieren de Python: 0
+2) Tiempo de finalidad por etapa (segundos); en Ethereum, 2 bloques de confirmación
+   Ethereum L1   [24, 24, 24]
+   Base (L2)     [0.2, 120, 1200]
+   Arbitrum One  [0.3, 'sin confirmar', 'sin confirmar']
+   Solana        [0.4, 'sin confirmar', 13]
+   Stellar       [5, 10, 15]
+3) El tiempo de la última etapa en dos escalas (barra de 40 casillas)
+   Ethereum L1      24  lineal #
+                        log    =======================
+   Base (L2)      1200  lineal ########################################
+                        log    ========================================
+   Solana           13  lineal #
+                        log    =====================
+   Stellar          15  lineal #
+                        log    =====================
+4) ¿Están las mismas constantes en los dos archivos?
+   Ethereum L1  barra 0.087 | tarjeta 0.087 | iguales
+   Base (L2)    barra 0.005 | tarjeta 0.005 | iguales
+   Arbitrum One barra 0.02 | tarjeta 0.02 | iguales
+   precio del gas Ethereum / Base = 17.4 veces

@@ -1,0 +1,26 @@
+collected: 2026-11-23T21:43Z errors: []
+types 18, products 62, numbers 51
+by cell: {'price': 20, 'mcap': 18, 'tvl': 6, 'apy': 7}
+products with no number at all: 39
+cross-check status: {'Verified': 10, 'Correction applied': 41, 'Partly unconfirmed': 11}
+
+type  prods price mcap  TVL  APY
+tsy      5    3    3    0    0
+dep      2    0    0    0    0
+stb      5    5    5    0    1
+yield    3    3    3    0    2
+eq       4    0    0    0    0
+bond     4    0    0    0    0
+wal      3    0    0    0    0
+
+numbers without source or as-of date: 0
+as-of dates: ['2026-10-22', '2026-11-22', '2026-11-23']
+
+Treasury and MMF products
+   BUIDL $1,554.0M Verified
+   BENJI No live value Correction applied
+   OUSG No live value Verified
+   USDY $2,365.5M Correction applied
+   USTB $682.5M Correction applied
+sum of market caps $4.60B / type size $14.09B
+products in both Treasury/MMF and yield-bearing: {'USDY'}

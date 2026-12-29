@@ -1,0 +1,6 @@
+source as is: settle -> move price
+  price at request 0.996551 | price used to settle 0.996551 | screen price after 0.998061
+  state claimable | 50 shares -> 49.827550 tUSD | settlement price = request price: True
+swapped order: move price -> settle
+  price at request 0.996551 | price used to settle 0.998061 | screen price after 0.998061
+  state claimable | 50 shares -> 49.903050 tUSD | settlement price = request price: False

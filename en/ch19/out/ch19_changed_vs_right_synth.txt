@@ -1,0 +1,10 @@
+changed? | matches? | gap to formula | screen
+pass | pass | 0.000 pp | correct
+pass | FAIL | 4.000 pp | numerator/denominator swapped
+FAIL | FAIL | 2.000 pp | ×100 missing
+pass | FAIL | 0.200 pp | rate one day stale (1303)
+pass | pass | 0.000 pp | rate slightly off (1300.5)
+FAIL | pass | 0.000 pp | ignores input (fixed 2.0)
+pass | FAIL | 4.000 pp | sign flipped
+Faults caught out of 6: changed? 2, matches? 4
+One-decimal rounding differs by at most 0.05 pp, so a 0.06 tolerance does not block a correct screen.

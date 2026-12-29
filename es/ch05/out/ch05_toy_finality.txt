@@ -1,0 +1,14 @@
+[cadena pública: final tras 2 bloque(s)]
+  tras el bloque 0 | simulado  0 s | submitted
+  tras el bloque 1 | simulado 12 s | included
+  tras el bloque 2 | simulado 24 s | included
+  tras el bloque 3 | simulado 36 s | finalized
+  tras el bloque 4 | simulado 48 s | finalized
+  ¿igual que ledger.js?: True
+[cadena con permisos: final tras 1 bloque(s)]
+  tras el bloque 0 | simulado  0 s | submitted
+  tras el bloque 1 | simulado 12 s | included
+  tras el bloque 2 | simulado 24 s | finalized
+  tras el bloque 3 | simulado 36 s | finalized
+  tras el bloque 4 | simulado 48 s | finalized
+  ¿igual que ledger.js?: True

@@ -1,0 +1,26 @@
+Rows on the gaps and sources screen: 8 {'Blank': 5, 'Not built': 2, 'Placeholder value': 1}
+  search 'rwa.xyz' → 1 ['Automatic collection of rwa.xyz values']
+  search 'fee' → 1 ['Average actual fee by chain']
+  search 'individual' → 0 []
+
+Source check by type (verified · corrected · partly unconfirmed / products)
+  Tokenized Treasuries and money market funds: 2·3·0 / 5
+  Deposit token: 0·2·0 / 2
+  Stablecoin: 0·5·0 / 5
+  Tokenized stocks·ETFs: 0·3·1 / 4
+  Tokenized bonds (including non-US): 1·2·1 / 4
+  Commodities (gold, etc.): 2·1·0 / 3
+  Real estate: 0·3·2 / 5
+  Private loans · private credit: 0·3·2 / 5
+  Private funds · private equity (PE/VC): 0·0·3 / 3
+  Infrastructure: 0·0·0 / 0  ← left out of the bars
+  Art · collectibles: 1·1·0 / 2
+  Carbon credits: 0·3·1 / 4
+  Receivables: 0·3·0 / 3
+  Intellectual property · royalties: 0·2·0 / 2
+  Yield-bearing stablecoin: 0·3·0 / 3
+  Liquid staking token: 0·3·1 / 4
+  Spot crypto ETFs: 4·1·0 / 5
+  Tokenized stocks in wallets: 0·3·0 / 3
+Total 62: verified 10(16%) · corrected 41(66%) · partly unconfirmed 11(18%)
+Products with no check field (vf) at all: 0

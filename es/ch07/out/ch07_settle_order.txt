@@ -1,0 +1,6 @@
+código tal cual: liquidar -> mover precio
+  precio al solicitar 0.996551 | precio usado al liquidar 0.996551 | precio en pantalla después 0.998061
+  estado claimable | 50 participaciones -> 49.827550 tUSD | precio de liquidación = precio al solicitar: True
+orden cambiado: mover precio -> liquidar
+  precio al solicitar 0.996551 | precio usado al liquidar 0.998061 | precio en pantalla después 0.998061
+  estado claimable | 50 participaciones -> 49.903050 tUSD | precio de liquidación = precio al solicitar: False

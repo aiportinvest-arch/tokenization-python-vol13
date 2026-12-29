@@ -1,0 +1,26 @@
+50 operations, including 14 transaction submissions and 17 blocks
+start time 399600 s, blocks to finality 2
+Blocks whose rebuilt hash matches: 17 / 17
+  #1 6ad4d04a06fe94bb  tx 1
+  #2 786cf9b96a13d0c7  tx 1
+  #17 d7e8c93c72b2bb05  tx 0
+empty blocks: [3, 4, 5, 17]
+13 transactions, status: {'finalized': 10, 'failed': 2, 'included': 1}
+  failed 045f33d6  block #2  NOT_VERIFIED
+  failed def6217c  block #14  BAD_SECRET
+
+untouched chain: 0
+Two kinds of tampering per block: that block number named 34 / 34 times
+
+[node test_vectors.js] exit code 0
+PASS balances
+PASS supply
+PASS requests
+PASS txs
+PASS blocks
+PASS offramp
+PASS escrow
+PASS verify_chain
+PASS offramp process (waits outside business hours -> processed on a business day)
+PASS tamper detected
+ALL PASS (10 checks)

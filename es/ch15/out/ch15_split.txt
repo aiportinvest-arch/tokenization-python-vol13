@@ -1,0 +1,24 @@
+Tipos agrupados distinto en el libro y en pantalla: [('Infraestructura', 'Respaldado por activo físico', 'Tipo privado')]
+
+Tipo | tamaño | respaldo | 1 2 3 4 | estandar.
+Materias primas (oro, etc.) | 7.08 | Verificado | Sí·Parcial·Sin confirmar·Parcial | 2
+Bienes raíces | 0.2178 | Verificado | Parcial·Bajo·Sin confirmar·Parcial | 1
+Arte · coleccionables | Sin confirmar | Sin contrastar | Sin confirmar·Bajo·Sin confirmar·Sin confirmar | 1
+Créditos de carbono | Sin confirmar | Sin contrastar | Parcial·Parcial·Sin confirmar·Sin confirmar | 2
+Infraestructura | Sin confirmar | Sin confirmar | Sin confirmar·Sin confirmar·Sin confirmar·Sin confirmar | 1
+Propiedad intelectual · regalías | Sin confirmar | Sin confirmar | Sin confirmar·Sin confirmar·Sin confirmar·Sin confirmar | 1
+Préstamos privados · crédito privado | 8.18 | Verificado | Sí·Parcial·Sin confirmar·Sin confirmar | 1
+Fondos privados · capital privado (PE/VC) | 2.53 | Verificado | Parcial·Bajo·Sin confirmar·Sin confirmar | 1
+Cuentas por cobrar | 1.6 | Sin contrastar | Sí·Sin confirmar·Sin confirmar·Sin confirmar | 2
+ETF spot de criptoactivos | 77.7 | Sin contrastar | Sí·Sí·Sí·Sin confirmar | 3
+Token de staking líquido | 18.8 | Sin contrastar | Sí·Parcial·Sin confirmar·Parcial | 2
+
+De 11 tipos, con tamaño 7, sin tamaño 4
+ Con tamaño, Verificado ['Materias primas (oro, etc.)', 'Bienes raíces', 'Préstamos privados · crédito privado', 'Fondos privados · capital privado (PE/VC)']
+ Con tamaño, Sin contrastar ['Cuentas por cobrar', 'ETF spot de criptoactivos', 'Token de staking líquido']
+ Emisor: {'Sí': 5, 'Parcial': 3, 'Sin confirmar': 3}
+ Liquidez: {'Parcial': 4, 'Bajo': 3, 'Sin confirmar': 3, 'Sí': 1}
+ Situación legal: {'Sin confirmar': 10, 'Sí': 1}
+ Custodia: {'Parcial': 3, 'Sin confirmar': 8}
+Tipos con gráfica de tendencia: [('Bienes raíces', 3), ('ETF spot de criptoactivos', 2), ('Token de staking líquido', 3)]
+Tendencia de bienes raíces ($M): [['09-15', 226.32], ['11-15', 212.9], ['11-23', 217.8]] -3.8%

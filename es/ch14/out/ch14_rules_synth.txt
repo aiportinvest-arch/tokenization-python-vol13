@@ -1,0 +1,12 @@
+producto | precio | cap.($M) | barra
+producto grande | 1.0 | 2,870.0 | se dibuja
+producto muy pequeño | 0.001 | 0.0 | se omite
+respuesta con capitalización 0 | 0.001 | Sin valor en vivo | se omite
+respuesta con precio vacío | Sin valor en vivo | Sin valor en vivo | se omite
+identificador ausente en la respuesta | Sin valor en vivo | Sin valor en vivo | se omite
+sin identificador | Sin valor en vivo | Sin valor en vivo | se omite
+
+etiqueta corregida
+  producto grande → $2,870.0M
+  producto muy pequeño → menos de $0.1M
+  respuesta con capitalización 0 → Sin valor en vivo

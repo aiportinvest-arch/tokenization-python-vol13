@@ -1,0 +1,31 @@
+[normal] fee 0.4 tUSD
+  block 0  + 0 s  submitted
+  block 1  +12 s  included
+  block 2  +24 s  included
+  block 3  +36 s  finalized
+  retry: duplicate True, 1 tx, me 899.6, recipient 100
+[delay] fee 1.6 tUSD
+  block 0  + 0 s  submitted
+  block 1  +12 s  submitted
+  block 2  +24 s  submitted
+  block 3  +36 s  included
+  block 4  +48 s  included
+  block 5  +60 s  finalized
+  retry: duplicate True, 1 tx, me 898.4, recipient 100
+[bad signature]
+  status: rejected
+  err: BAD_SIGNATURE
+  pending: 0
+  sig: [0, 1]
+  seen: False
+  me: 1000
+[retry after rejection]
+  dup: False
+  status: included
+  amt: 0
+  me: 999.6
+  bob: 0
+[toyledger.py] submitted -> included -> included -> finalized
+  same order as the screen ledger: True
+  retry returns the same ID: True
+  me 900.0 / recipient 100.0 (no fee)

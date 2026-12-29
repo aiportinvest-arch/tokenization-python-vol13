@@ -1,0 +1,14 @@
+[public chain: final after 2 block(s)]
+  after block 0 | simulated  0 s | submitted
+  after block 1 | simulated 12 s | included
+  after block 2 | simulated 24 s | included
+  after block 3 | simulated 36 s | finalized
+  after block 4 | simulated 48 s | finalized
+  same as ledger.js: True
+[permissioned chain: final after 1 block(s)]
+  after block 0 | simulated  0 s | submitted
+  after block 1 | simulated 12 s | included
+  after block 2 | simulated 24 s | finalized
+  after block 3 | simulated 36 s | finalized
+  after block 4 | simulated 48 s | finalized
+  same as ledger.js: True

@@ -1,0 +1,16 @@
+18 types x four questions = 72 cells
+  Issuer       Yes 12 · Partial 3 · Unconfirmed 3 · Low 0
+  Liquidity    Yes 1 · Partial 10 · Unconfirmed 4 · Low 3
+  Legal status Yes 2 · Partial 1 · Unconfirmed 15 · Low 0
+  Custody      Yes 1 · Partial 4 · Unconfirmed 13 · Low 0
+  Total        Yes 16 · Partial 18 · Unconfirmed 35 · Low 3
+
+Types where individual access is partly possible (some)
+  Tokenized Treasuries and money market funds: Issuer Yes · Liquidity Partial · Legal status Yes · Custody Unconfirmed
+All four cells 'Yes': none
+All four cells 'Unconfirmed': Infrastructure, Intellectual property · royalties
+
+First records of the change alerts
+  2026-03-30 | Private fund access for individuals | status Public data summary (not cross-checked) | same as a type name False | in manual.json False | in token.json False
+  2026-11-23 | Tokenized Treasuries · MMF | status Research data (Verified) | same as a type name False | in manual.json False | in token.json False
+  2026-11-23 | Commodities (gold, etc.) | status Research data (Verified) | same as a type name True | in manual.json False | in token.json False

@@ -1,0 +1,19 @@
+[Block 1] send both tokens to the same person
+  tUSD 10 -> carol: included
+  tSEC 10 -> carol: failed NOT_VERIFIED
+  tSEC 10 -> bob: included
+  balance tUSD {'alice': 90.0, 'bob': 0.0, 'carol': 10.0}
+  balance tSEC {'alice': 40.0, 'bob': 10.0, 'carol': 0.0}
+An issuer not on the list attaches a claim: UNTRUSTED_ISSUER
+
+Eligible after removing issuer1: no one | claim records left 2
+[Block 2] after removing the issuer
+  tSEC 5 -> alice: failed SENDER_NOT_VERIFIED
+  tUSD 5 -> alice: included
+  balance tUSD {'alice': 95.0, 'bob': 0.0, 'carol': 5.0}
+  balance tSEC {'alice': 40.0, 'bob': 10.0, 'carol': 0.0}
+
+Check order (which is caught first when several things are wrong)
+  amount 0, not eligible -> BAD_AMOUNT
+  short balance, not eligible -> INSUFFICIENT
+  sender not eligible -> SENDER_NOT_VERIFIED

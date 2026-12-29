@@ -1,0 +1,8 @@
+1) The vault holds only 30 tUSD; claim 50 shares (NAV 1)
+   claim -> INSUFFICIENT | supply 0.0 | locked shares 0.0 | cash received 0.0
+   claim -> INSUFFICIENT | supply -50.0 | locked shares -50.0 | cash received 0.0
+   claim after refilling the vault -> OK | cash received 50.0 | supply -100.0
+   does ledger.js change supply and locked shares the same way: True
+   with the check placed first -> TREASURY_SHORT | supply 50.0 | locked shares 50.0
+2) A request of 1 base unit next to a large request of 1000 shares, limit 60
+   small request's share 0 | state partial | claim -> BAD_AMOUNT | state after claim partial

@@ -1,0 +1,17 @@
+[if nothing were skipped] mean 7.5 s, median 7.5 s
+   5% 6.1 s, 95% 8.9 s | over 9 s 0.0%, over 90 s 0.000%
+[normal mode] mean 21.4 s, median 18.8 s
+   5% 7.7 s, 95% 44.3 s | over 9 s 91.2%, over 90 s 0.050%
+[delay mode] mean 27.5 s, median 24.8 s
+   5% 13.6 s, 95% 50.6 s | over 9 s 100.0%, over 90 s 0.088%
+[permissioned chain (1 block)] mean 11.5 s, median 8.9 s
+   5% 3.5 s, 95% 28.4 s | over 9 s 49.3%, over 90 s 0.003%
+[lots of other transactions] mean 8.0 s, median 7.7 s
+   5% 6.2 s, 95% 11.1 s | over 9 s 13.8%, over 90 s 0.000%
+
+By hand: first block 1.5 + later blocks 2 x 3.0 / 0.3 = 21.5 s
+Chance of at most 1 success in 29 empty-block attempts = 0.043%
+  chance it is done after waiting 15 s: 34.7%
+  chance it is done after waiting 30 s: 80.6%
+  chance it is done after waiting 60 s: 98.9%
+  chance it is done after waiting 90 s: 100.0%

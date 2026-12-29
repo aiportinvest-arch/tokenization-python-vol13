@@ -1,0 +1,14 @@
+1) Stablecoin: off-ramp request → 36 s final → processed
+   processed orders [1] · paid Fri 15:00:36
+2) Tokenized MMF: redemption request → settle → claim → off-ramp
+   claim right after request: BAD_STATE
+   Mon 09:00, settle at Friday NAV (66 h old): PAUSED_STALE_NAV
+   settle at new NAV 1.0004 → 100.04 tUSD · paid Mon 09:01:12
+3) Treasury holds only the 100 subscribed and NAV rose
+   before claim: supply 100 · locked shares 100 · request claimable
+   claim: INSUFFICIENT → supply 0 · locked shares 0 · request claimable
+4) Sending shares straight to the off-ramp
+   off-ramp address not on the allow list: NOT_VERIFIED
+   after registering: [1] bank_paid · processed without settlement
+5) Match nextBiz9 against the original JavaScript
+   168 whole hours matching: 168 / 168 · Fri 15:00 → Mon 09:00:00

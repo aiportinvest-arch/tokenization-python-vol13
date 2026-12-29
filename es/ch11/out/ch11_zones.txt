@@ -1,0 +1,18 @@
+61 pasos del control deslizante
+  por palabra de estado: {'Desviación grande': 36, 'Desviación': 20, 'Rango normal': 5}
+  pasos con un solo tramo: 58, de ellos con palabra distinta: 0
+  Pasos que caen en el borde de dos tramos:
+    -1.5%  palabra 'Desviación grande'  dibujo Desviación grande | Desviación
+    -0.3%  palabra 'Desviación'  dibujo Desviación | Rango normal
+    +0.3%  palabra 'Desviación'  dibujo Rango normal | Desviación
+
+El mismo precio, dos etiquetas (control de desviación / casilla de precio supuesto)
+  1.000 USD   +0.0%  Rango normal / Dentro del ancla
+  0.997 USD   -0.3%  Desviación / Dentro del ancla
+  0.996 USD   -0.4%  Desviación / Dentro del ancla
+  0.995 USD   -0.5%  Desviación / Precaución
+  0.985 USD   -1.5%  Desviación grande / Precaución
+  0.982 USD   -1.8%  Desviación grande / Precaución
+  0.980 USD   -2.0%  Desviación grande / Fuera del ancla
+  0.950 USD   -5.0%  Desviación grande / Fuera del ancla
+  0.900 USD  -10.0%  Desviación grande / Fuera del ancla

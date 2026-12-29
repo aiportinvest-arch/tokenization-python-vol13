@@ -1,0 +1,17 @@
+[si no se saltara ninguno] media 7.5 s, mediana 7.5 s
+   5% 6.1 s, 95% 8.9 s | más de 9 s 0.0%, más de 90 s 0.000%
+[modo normal] media 21.4 s, mediana 18.8 s
+   5% 7.7 s, 95% 44.3 s | más de 9 s 91.2%, más de 90 s 0.050%
+[modo retraso] media 27.5 s, mediana 24.8 s
+   5% 13.6 s, 95% 50.6 s | más de 9 s 100.0%, más de 90 s 0.088%
+[cadena con permisos (1 bloque)] media 11.5 s, mediana 8.9 s
+   5% 3.5 s, 95% 28.4 s | más de 9 s 49.3%, más de 90 s 0.003%
+[muchas otras transacciones] media 8.0 s, mediana 7.7 s
+   5% 6.2 s, 95% 11.1 s | más de 9 s 13.8%, más de 90 s 0.000%
+
+A mano: primer bloque 1.5 + bloques posteriores 2 x 3.0 / 0.3 = 21.5 s
+Probabilidad de 1 éxito o menos en 29 intentos de bloque vacío = 0.043%
+  probabilidad de haber terminado tras esperar 15 s: 34.7%
+  probabilidad de haber terminado tras esperar 30 s: 80.6%
+  probabilidad de haber terminado tras esperar 60 s: 98.9%
+  probabilidad de haber terminado tras esperar 90 s: 100.0%

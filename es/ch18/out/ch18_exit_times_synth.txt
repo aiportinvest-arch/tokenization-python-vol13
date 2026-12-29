@@ -1,0 +1,12 @@
++ = semana siguiente · depósito: la hora de la solicitud
+solicitud → stablecoin / MMF(libro) / MMF(pantalla análisis)
+mié 08:00 → mié 09:00:00 / mié 09:01:12 / jue 09:00:00
+vie 10:00 → vie 10:00:36 / +lun 09:01:12 / +mar 09:00:00
+vie 15:00 → vie 15:00:36 / +lun 09:01:12 / +mar 09:00:00
+vie 16:59:50 → +lun 09:00:00 / +lun 09:01:12 / +mar 09:00:00
+vie 21:00 → +lun 09:00:00 / +lun 09:01:12 / +mar 09:00:00
+sáb 12:00 → +lun 09:00:00 / +lun 09:01:12 / +mar 09:00:00
+
+Horas de espera desde vie 15:00: depósito 0.00 / stablecoin 0.01 / MMF libro 66.02 / MMF pantalla análisis 90.00
+De 168 horas en punto, stablecoin y MMF(libro) llegan en la misma hora: 128
+Espera media en las horas de la semana (h): stablecoin 15.6 · MMF libro 22.8 · MMF pantalla análisis 53.6

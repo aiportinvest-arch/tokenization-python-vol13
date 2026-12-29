@@ -1,0 +1,13 @@
+Escena de cobro en los vectores
+   setclock día 4 vie 18:00
+   offproc esperado []
+   setclock día 7 lun 10:00
+   offproc esperado [1]
+Python     [[], [1]] saldo de ventanilla 40 estado bank_paid
+JavaScript [[], [1]]
+¿los tres valores son iguales?: True
+
+Hora de los tres últimos bloques
+  #15 399,768 (día 4 vie 15:02) 12 s después del anterior
+  #16 399,780 (día 4 vie 15:03) 12 s después del anterior
+  #17 640,800 (día 7 lun 10:00) 241,020 s después del anterior

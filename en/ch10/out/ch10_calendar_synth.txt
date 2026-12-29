@@ -1,0 +1,20 @@
+Site rule
+  Fri 14:00 -> Fri 14:00  (0 h)
+  Fri 16:00 -> Fri 16:00  (0 h)
+  Fri 21:00 -> next week Mon 09:00  (60 h)
+  average wait over the 168 hours of week 1: 15.6 h, max 64 h
+Monday holiday
+  Fri 14:00 -> Fri 14:00  (0 h)
+  Fri 16:00 -> Fri 16:00  (0 h)
+  Fri 21:00 -> next week Tue 09:00  (84 h)
+  average wait over the 168 hours of week 1: 23.5 h, max 88 h
+15:00 cutoff
+  Fri 14:00 -> Fri 14:00  (0 h)
+  Fri 16:00 -> next week Mon 09:00  (65 h)
+  Fri 21:00 -> next week Mon 09:00  (60 h)
+  average wait over the 168 hours of week 1: 17.2 h, max 66 h
+24 hours
+  Fri 14:00 -> Fri 14:00  (0 h)
+  Fri 16:00 -> Fri 16:00  (0 h)
+  Fri 21:00 -> Fri 21:00  (0 h)
+  average wait over the 168 hours of week 1: 0.0 h, max 0 h

@@ -1,0 +1,18 @@
+req cap | 1st quarter paid, carried | queue Q8 | original
+  7% 5% |   71%  2.0%p |  16.0% | same
+  3% 5% |  100%  0.0%p |   0.0% | same
+ 10% 7% |   70%  3.0%p |  24.0% | same
+ 12% 5% |   42%  7.0%p |  56.0% | same
+  5% 5% |  100%  0.0%p |   0.0% | same
+
+Request 7%, cap 5%: share received out of the whole queue
+ Q1 queue+new request    7% →  71%
+ Q2 queue+new request    9% →  56%
+ Q3 queue+new request   11% →  45%
+ Q4 queue+new request   13% →  38%
+ Q5 queue+new request   15% →  33%
+ Q6 queue+new request   17% →  29%
+ Q7 queue+new request   19% →  26%
+ Q8 queue+new request   21% →  24%
+
+Case: requested 13.0, queued 4.6 → paid 65% (screen text: about 2/3)

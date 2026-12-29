@@ -1,0 +1,19 @@
+89 cambios diarios
+  el mayor de un día: 2026-09-17 +23pb
+  los otros 88: tamaño promedio 1.3pb, máximo 4pb
+  del cambio total de +28pb, ese día aporta +23pb y los demás suman +5pb
+
+Antes y después del escalón
+  45 días antes: promedio 3.637%  rango 3.57~3.68
+  45 días después: promedio 3.898%  rango 3.85~3.97
+  diferencia de promedios +26.1pb
+
+calendario 129 días, entre semana 93, datos 90
+  días entre semana ausentes: 2026-09-07, 2026-10-12, 2026-11-11
+
+Ancho de la barra de diferencia
+  diferencia 0.02%p -> barra 0.8%
+  diferencia 0.38%p -> barra 15.2%
+  diferencia 1.00%p -> barra 40.0%
+  diferencia 2.50%p -> barra 100.0%
+  diferencia 4.00%p -> barra 100.0%

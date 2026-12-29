@@ -1,0 +1,22 @@
+constante del código USDC 0.999369 -> desviación -0.063%
+veces que aparece la constante: 2
+líneas que sobrescriben AN.peg con el archivo de datos: 0
+
+Precios y desviaciones del archivo de datos
+  USDT  0.99871 USD  -0.129%  oferta 174.62B
+  USDC  0.99986 USD  -0.014%  oferta 68.73B
+  USDe  0.99971 USD  -0.029%  oferta 4.86B
+  DAI   1.00003 USD  +0.003%  oferta 4.53B
+  USDS  1.00013 USD  +0.013%  oferta 3.27B
+
+Control deslizante (tipo 1,339.44)
+  +1.0%  $101.00  135,283 KRW
+  +0.0%  $100.00  133,944 KRW
+  -0.3%  $99.70  133,542 KRW
+  -1.5%  $98.50  131,935 KRW
+  -3.0%  $97.00  129,926 KRW
+  -5.0%  $95.00  127,247 KRW
+
+local 1,364 / tipo 1,339.44 - 1 = +1.834%
+fecha del tipo 2026-11-20, fecha del precio local 2026-11-23
+la fecha final del cálculo del desfase está escrita en el código: 2026-11-23

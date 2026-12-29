@@ -1,0 +1,19 @@
+89 daily changes
+  largest single day: 2026-09-17 +23bp
+  the other 88: average size 1.3bp, max 4bp
+  of the total change +28bp, that day is +23bp and the other days sum to +5bp
+
+Before and after the step
+  45 days before: mean 3.637%  range 3.57~3.68
+  45 days after:  mean 3.898%  range 3.85~3.97
+  difference of means +26.1bp
+
+calendar 129 days, weekdays 93, data 90
+  missing weekdays: 2026-09-07, 2026-10-12, 2026-11-11
+
+Width of the gap bar
+  gap 0.02%p -> bar 0.8%
+  gap 0.38%p -> bar 15.2%
+  gap 1.00%p -> bar 40.0%
+  gap 2.50%p -> bar 100.0%
+  gap 4.00%p -> bar 100.0%

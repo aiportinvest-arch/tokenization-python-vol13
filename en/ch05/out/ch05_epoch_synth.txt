@@ -1,0 +1,14 @@
+1) Latest block minus finalized block, time gap (32 positions in an epoch)
+   min 768 s (12.8 min) | mean 954 s (15.9 min) | max 1140 s (19.0 min)
+   Is the screen's 'measured about 15 min' (900 s) inside this range: True
+   position where it is 900 s: slot number 12 of the epoch
+2) Wait from inclusion in a block to finality
+   min 768 s (12.8 min) | mean 954 s (15.9 min) | max 1140 s (19.0 min)
+3) Compared with the screen formula (confirmation blocks x 12 s)
+     1 blocks =   12 s | positions final within this time  0/32
+     2 blocks =   24 s | positions final within this time  0/32
+    12 blocks =  144 s | positions final within this time  0/32
+    32 blocks =  384 s | positions final within this time  0/32
+    64 blocks =  768 s | positions final within this time  1/32
+4) L2: assume the batch is posted after 120 s and then waits for L1 finality
+   min 888 s (14.8 min) | max 1260 s (21.0 min) | screen value 1200 s (20.0 min)

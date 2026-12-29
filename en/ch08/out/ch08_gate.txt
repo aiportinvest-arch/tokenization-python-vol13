@@ -1,0 +1,18 @@
+[limit 60 shares | requests [80, 40] | NAV 1.000000] same as ledger.js: True
+  cycle 1 queued 120.000000 | 40.000000 sh -> 40.000000 tUSD (partial) / 20.000000 sh -> 20.000000 tUSD (partial)
+         paid total 60000000 base units, short of limit by 0
+  cycle 2 queued 60.000000 | 40.000000 sh -> 40.000000 tUSD (claimable) / 20.000000 sh -> 20.000000 tUSD (claimable)
+         paid total 60000000 base units, short of limit by 0
+[limit 100 shares | requests [150, 20] | NAV 1.040000] same as ledger.js: True
+  cycle 1 queued 170.000000 | 88.235294 sh -> 91.764705 tUSD (partial) / 11.764705 sh -> 12.235293 tUSD (partial)
+         paid total 99999999 base units, short of limit by 1
+  cycle 2 queued 70.000001 | 61.764706 sh -> 64.235294 tUSD (claimable) / 8.235295 sh -> 8.564706 tUSD (claimable)
+         paid total 70000001 base units, short of limit by 0
+[limit 60 shares | requests [80, 40] | NAV 0.996551] same as ledger.js: True
+  cycle 1 queued 120.000000 | 40.000000 sh -> 39.862040 tUSD (partial) / 20.000000 sh -> 19.931020 tUSD (partial)
+         paid total 60000000 base units, short of limit by 0
+  cycle 2 queued 60.000000 | 40.000000 sh -> 39.862040 tUSD (claimable) / 20.000000 sh -> 19.931020 tUSD (claimable)
+         paid total 60000000 base units, short of limit by 0
+[If a claim is delayed] limit 60, requests [80, 40], only investor 2 claims
+  cycle 1 queue in settlement 120.00 | investor 1 partial | investor 2 partial
+  cycle 2 queue in settlement 20.00 | investor 1 partial | investor 2 claimable

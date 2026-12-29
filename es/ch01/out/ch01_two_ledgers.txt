@@ -1,0 +1,12 @@
+Nombres contados: A TokenLedger, B submitTx(, C produceBlock(, D verifyChain(
+file                 A   B   C   D
+ledger.js            2   0   1   1
+token.js             0  11   4   2
+protocol_view.js     0   2   0   0
+ledger_live.js       0   1   0   0
+
+Horas en que los tres relojes coinciden: 168 / 168
+Horas con el banco abierto: 40 / 168 = 23.8%
+Retiro pedido a cada hora en punto: espera media 15.6 h, máxima 64 h
+Hora de pedido con la espera más larga: vie 17:00
+Finalidad del libro: 36 s (tres bloques), a cualquier hora

@@ -1,0 +1,9 @@
+pass  no missing translation keys (of 203 base keys)
+pass  no Korean left in English or Spanish
+pass  no unfilled placeholders
+pass  all 202 keys used by the body template exist
+      keys the template does not use: 1 (the build ignores them)
+pass  JavaScript syntax, 15 files
+pass  shared test ALL PASS (10 checks)
+pass  as-of date and source on 17 data items
+exit code would be 0

@@ -1,0 +1,14 @@
+ 1. subscribe 100 before check   -> NOT_VERIFIED      same
+ 2. subscribe 100 after check    -> 100346093         same
+ 3. request redemption of 50     -> 1                 same
+ 4. claim before settlement      -> BAD_STATE         same
+ 5. Mon 09:00 settle, old price  -> PAUSED_STALE_NAV  same
+ 6. post a new Monday price      -> OK                same
+ 7. settle again                 -> OK                same
+ 8. cancel after settlement      -> CANNOT_CANCEL     same
+ 9. someone else claims          -> BAD_STATE         same
+10. owner claims                 -> 49827550          same
+11. claim once more              -> BAD_STATE         same
+end: my tUSD 949.827550 | vault tUSD 2050.172450 | my shares 50.346093 | supply 50.346093
+same as the end balances of ledger.js: True
+Friday 15:00 -> Monday 09:00 = 66 hours, limit 48 hours

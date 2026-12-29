@@ -1,0 +1,14 @@
+[código actual] saldo inicial 1,000, comisión 0.4 tUSD
+  enviar 999.6 -> included 
+      yo 0, destinatario 999.6, casilla de comisión 0.4, total 3,000
+  enviar 999.7 -> included 
+      yo -0.1, destinatario 999.7, casilla de comisión 0.4, total 3,000
+  enviar 1000 -> included 
+      yo -0.4, destinatario 1000, casilla de comisión 0.4, total 3,000
+[monto sumado a la revisión] saldo inicial 1,000, comisión 0.4 tUSD
+  enviar 999.6 -> included 
+      yo 0, destinatario 999.6, casilla de comisión 0.4, total 3,000
+  enviar 999.7 -> failed FEE_INSUFFICIENT
+      yo 1000, destinatario 0, casilla de comisión 0, total 3,000
+  enviar 1000 -> failed FEE_INSUFFICIENT
+      yo 1000, destinatario 0, casilla de comisión 0, total 3,000

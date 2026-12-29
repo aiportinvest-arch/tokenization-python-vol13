@@ -1,0 +1,18 @@
+tipos con valor: 12, promedio 34.35
+Stablecoin: puesto 1, frente al promedio +695.3%
+promedio sin el puesto 1: 12.64
+tipos sobre el promedio: ['Stablecoin', 'ETF spot de criptoactivos']
+
+Separado por base
+  Capitalización: 1 tipo(s), promedio 273.23, primero Stablecoin
+  Activos netos: 1 tipo(s), promedio 77.70, primero ETF spot de criptoactivos
+  TVL: 2 tipo(s), promedio 10.20, primero Token de staking líquido
+  Distribución: 8 tipo(s), promedio 5.12, primero Bonos del Tesoro y fondos del mercado monetario tokenizados
+fechas de referencia: ['2026-11-14', '2026-11-19', '2026-11-23', '2026-Q1~']
+
+ancho (%)    lineal  log
+   273.230   100.0  100.0  Stablecoin
+    77.700    28.4   90.0  ETF spot de criptoactivos
+    14.090     5.2   76.3  Bonos del Tesoro y fondos del mercado monetario tokenizados
+     0.218     1.5   43.1  Bienes raíces
+tipos dibujados con el mínimo de 1.5% en escala lineal: 5

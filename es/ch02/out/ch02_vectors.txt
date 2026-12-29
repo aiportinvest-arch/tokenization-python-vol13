@@ -1,0 +1,26 @@
+50 operaciones, de ellas 14 envíos de transacción y 17 bloques
+hora de partida 399600 s, bloques para la finalidad 2
+Bloques cuyo hash rehecho coincide: 17 / 17
+  #1 6ad4d04a06fe94bb  tx 1
+  #2 786cf9b96a13d0c7  tx 1
+  #17 d7e8c93c72b2bb05  tx 0
+bloques vacíos: [3, 4, 5, 17]
+13 transacciones, estado: {'finalized': 10, 'failed': 2, 'included': 1}
+  fallida 045f33d6  bloque #2  NOT_VERIFIED
+  fallida def6217c  bloque #14  BAD_SECRET
+
+cadena sin tocar: 0
+Dos alteraciones por bloque: señaló su número 34 / 34 veces
+
+[node test_vectors.js] código de salida 0
+PASS balances
+PASS supply
+PASS requests
+PASS txs
+PASS blocks
+PASS offramp
+PASS escrow
+PASS verify_chain
+PASS offramp process (espera fuera del horario bancario -> se procesa en día hábil)
+PASS tamper detected
+ALL PASS (10 checks)

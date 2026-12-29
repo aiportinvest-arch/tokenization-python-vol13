@@ -1,0 +1,20 @@
+1) Producto inventado que rinde exactamente la tasa de referencia
+  Simple 360 d (SOFR)     3.920%   dif. según la pantalla +0.000%p
+  Simple 365 d (APR)      3.974%   dif. según la pantalla +0.054%p
+  Anualizada 7 d          3.976%   dif. según la pantalla +0.056%p
+  Compuesta 365 d (APY)   4.054%   dif. según la pantalla +0.134%p
+
+2) El mismo, tras una comisión anual inventada de 0.15%
+  Simple 360 d (SOFR)     3.772%   dif. según la pantalla -0.148%p
+  Simple 365 d (APR)      3.824%   dif. según la pantalla -0.096%p
+  Anualizada 7 d          3.826%   dif. según la pantalla -0.094%p
+  Compuesta 365 d (APY)   3.898%   dif. según la pantalla -0.022%p
+
+3) Equivalente en simple 360 d de una entrada de 4.30% según su definición
+  si 4.30% es simple 360 d: 4.300%, diferencia con SOFR +0.380%p
+  si 4.30% es simple 365 d: 4.241%, diferencia con SOFR +0.321%p
+  si 4.30% es compuesta 365 d: 4.153%, diferencia con SOFR +0.233%p
+
+4) Interés de 10,000 dólares durante un año (365 días)
+  A la tasa de referencia  simple  397.44 USD  reinversión diaria  405.43 USD
+  Tras la comisión         simple  382.44 USD  reinversión diaria  389.83 USD
