@@ -1,11 +1,11 @@
-1) una billetera con 10 participaciones pide rescatar -100 (precio 1)
+1) una billetera con 10 participaciones pide reembolsar -100 (precio 1)
    solicitud: correcto(1) | mis participaciones 110.0 | emisión 10.0
-   rescatar y reclamar las que aparecieron: correcto(100000000) | mis tUSD 1090.0 | emisión -90.0
+   reembolsar y reclamar las que aparecieron: correcto(100000000) | mis tUSD 1090.0 | emisión -90.0
    con una línea de revisión: BAD_AMOUNT
-2) solicitud de rescate de 0 participaciones: correcto(1)
+2) solicitud de reembolso de 0 participaciones: correcto(1)
    reclamo tras la liquidación: BAD_AMOUNT | la solicitud sigue claimable
 3) reclamo de alguien a quien se le revocó la elegibilidad tras la solicitud: correcto(49827550) | nueva suscripción: NOT_VERIFIED
-4) suscribir 100 tUSD y rescatar todo al mismo precio
+4) suscribir 100 tUSD y reembolsar todo al mismo precio
    precio 0.996551 | participaciones 100346093 | faltante al volver 1 unidades mínimas
    precio 1.000000 | participaciones 100000000 | faltante al volver 0 unidades mínimas
    precio 1.040000 | participaciones 96153846 | faltante al volver 1 unidades mínimas

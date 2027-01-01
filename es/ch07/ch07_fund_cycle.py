@@ -30,7 +30,7 @@ def step(name, fn):
 step("suscribir 100 sin verificar", lambda: f.subscribe("me", 100 * S))
 f.register_claim("kyc", "me", "KYC")
 step("suscribir 100 verificado", lambda: f.subscribe("me", 100 * S))
-step("pedir rescate de 50", lambda: f.request_redeem("me", 50 * S))
+step("pedir reembolso de 50", lambda: f.request_redeem("me", 50 * S))
 step("reclamar antes de liquidar", lambda: f.claim("me", 1))
 step("lunes 09:00, precio anterior", lambda: f.settle("admin", 1, MON9))
 step("publicar precio del lunes", lambda: f.set_nav("admin", NAV, MON9))

@@ -7,7 +7,7 @@ participaciones por una suscripción de 100 tUSD
   dividido por el valor original 100346093 -> 100.3461 -> pantalla 100.35
   dividido por 0.9966            100341159 -> 100.3412 -> en pantalla sería 100.34
   diferencia 4934 unidades mínimas
-monto del rescate de 50 participaciones 49827550 -> 49.83 tUSD
+monto del reembolso de 50 participaciones 49827550 -> 49.83 tUSD
 
 rango de valores originales que se ven como 0.9966, y las participaciones entonces
   original 996550 | en pantalla 0.9966 | 100 tUSD -> 100.3462 (100.35)

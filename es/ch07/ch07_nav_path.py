@@ -28,7 +28,7 @@ print("  dividido por el valor original", amt * S // nav, "->", f"{amt / nav:.4f
 print("  dividido por 0.9966           ", amt * S // 996_600, "->", f"{amt / 996_600:.4f}", "-> en pantalla sería", f"{amt / 996_600:.2f}")
 print("  diferencia", (amt * S // nav) - (amt * S // 996_600), "unidades mínimas")
 cash = 50 * S * nav // S
-print("monto del rescate de 50 participaciones", cash, "->", f"{cash / S:.2f} tUSD")
+print("monto del reembolso de 50 participaciones", cash, "->", f"{cash / S:.2f} tUSD")
 
 print("\nrango de valores originales que se ven como 0.9966, y las participaciones entonces")
 for x in (996_550, 996_551, 996_600, 996_649):

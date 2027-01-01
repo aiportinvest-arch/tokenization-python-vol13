@@ -1,6 +1,6 @@
  1. suscribir 100 sin verificar  -> NOT_VERIFIED      iguales
  2. suscribir 100 verificado     -> 100346093         iguales
- 3. pedir rescate de 50          -> 1                 iguales
+ 3. pedir reembolso de 50        -> 1                 iguales
  4. reclamar antes de liquidar   -> BAD_STATE         iguales
  5. lunes 09:00, precio anterior -> PAUSED_STALE_NAV  iguales
  6. publicar precio del lunes    -> correcto          iguales
